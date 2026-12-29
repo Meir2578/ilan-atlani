@@ -85,6 +85,8 @@ L["fr"] = {
     "hero_cta": "Écrire sur WhatsApp",
     "hero_second": "Voir les réalisations",
     "hero_area": "Jérusalem, et déplacements dans tout Israël",
+    "utility_note": "Devis après visite, sans engagement",
+    "gallery_empty_line": "Emplacement prêt pour une photo de réalisation",
     "area_label": "Zone d'intervention",
     "index_label": "Les trois domaines",
     "section_kicker": "Domaine",
@@ -133,6 +135,8 @@ L["en"] = {
     "hero_cta": "Message on WhatsApp",
     "hero_second": "See the projects",
     "hero_area": "Jerusalem, and anywhere in Israel",
+    "utility_note": "Quote after the visit, no obligation",
+    "gallery_empty_line": "Ready for a photo of a finished project",
     "area_label": "Service area",
     "index_label": "The three trades",
     "section_kicker": "Trade",
@@ -181,6 +185,8 @@ L["he"] = {
     "hero_cta": "לכתוב בוואטסאפ",
     "hero_second": "לעבודות",
     "hero_area": "ירושלים, ונסיעות בכל הארץ",
+    "utility_note": "הצעת מחיר אחרי ביקור, בלי התחייבות",
+    "gallery_empty_line": "מקום פנוי לתמונת עבודה",
     "area_label": "אזור פעילות",
     "index_label": "שלושת התחומים",
     "section_kicker": "תחום",
@@ -269,9 +275,9 @@ def lang_switch(t):
 
 def trade_section(idx, key, t):
     tr = T[key][t["code"]]
-    icon = ICONS[T[key]["icon"]]
     num = "%02d" % (idx + 1)
-    items = "".join('<li>%s<span>%s</span></li>' % (ICONS["check"], html.escape(i)) for i in tr["items"])
+
+    specs = "".join('<li><span>%s</span></li>' % html.escape(i) for i in tr["items"])
 
     projects = load_projects(T[key]["dir"])
     tiles = []
@@ -280,16 +286,16 @@ def trade_section(idx, key, t):
             caption = html.escape((p["caption"] or {}).get(t["code"], "") or "")
             if p["image"]:
                 tiles.append(
-                    '<figure class="shot"><img src="%s" alt="%s" loading="lazy" width="800" height="600">'
+                    '<figure class="tile"><img src="%s" alt="%s" loading="lazy" width="800" height="800">'
                     '<figcaption>%s</figcaption></figure>' % (html.escape(p["image"]), caption, caption))
             else:
-                tiles.append('<div class="shot shot-empty"><span class="shot-icon">%s</span>'
-                             '<span class="shot-label">%s</span></div>' % (ICONS["camera"], t["photo_pending"]))
+                tiles.append('<div class="tile tile-empty"><span class="tile-label">%s</span></div>'
+                             % t["photo_pending"])
         gallery_note = ""
     else:
         for _ in range(PLACEHOLDERS_PER_GALLERY):
-            tiles.append('<div class="shot shot-empty"><span class="shot-icon">%s</span>'
-                         '<span class="shot-label">%s</span></div>' % (ICONS["camera"], t["photo_pending"]))
+            tiles.append('<div class="tile tile-empty"><span class="tile-label">%s</span></div>'
+                         % t["photo_pending"])
         gallery_note = '<p class="gallery-note">%s</p>' % html.escape(t["gallery_note"])
 
     alt_class = " section-alt" if idx % 2 == 1 else ""
@@ -297,32 +303,25 @@ def trade_section(idx, key, t):
     <section class="section trade%(alt)s" id="%(key)s">
       <div class="wrap">
         <header class="trade-head">
-          <span class="trade-num">%(num)s</span>
-          <div>
-            <p class="kicker">%(kicker)s</p>
-            <h2>%(title)s</h2>
-          </div>
-          <span class="trade-icon">%(icon)s</span>
+          <p class="kicker"><span class="kicker-num">%(num)s</span>%(kicker)s</p>
+          <h2>%(title)s</h2>
         </header>
-        <div class="trade-body">
+        <div class="trade-grid">
           <div class="trade-intro">
             <p class="trade-text">%(text)s</p>
-            <ul class="ticks">%(items)s</ul>
-            <a class="btn btn-primary" href="%(wa)s" target="_blank" rel="noopener">%(waicon)s<span>%(cta)s</span></a>
+            <ul class="specs">%(specs)s</ul>
+            <a class="link-cta" href="%(wa)s" target="_blank" rel="noopener"><span>%(cta)s</span><span class="arrow" aria-hidden="true">&#8594;</span></a>
           </div>
           <div class="gallery-block">
-            <p class="kicker gallery-kicker">%(gallery_kicker)s</p>
-            <h3>%(gallery)s</h3>
             <div class="gallery">%(tiles)s</div>
             %(gallery_note)s
           </div>
         </div>
       </div>
     </section>""" % {
-        "alt": alt_class, "key": T[key]["dir"], "num": num, "kicker": t["section_kicker"],
-        "title": html.escape(tr["title"]), "icon": icon, "text": html.escape(tr["text"]), "items": items,
-        "wa": wa_link(t, tr["wa"]), "waicon": WA_ICON, "cta": html.escape(tr["cta"]),
-        "gallery_kicker": t["gallery_kicker"], "gallery": html.escape(tr["gallery"]),
+        "alt": alt_class, "key": T[key]["dir"], "num": num, "kicker": html.escape(t["section_kicker"]),
+        "title": html.escape(tr["title"]), "text": html.escape(tr["text"]), "specs": specs,
+        "wa": wa_link(t, tr["wa"]), "cta": html.escape(tr["cta"]),
         "tiles": "".join(tiles), "gallery_note": gallery_note,
     }
 
@@ -335,14 +334,15 @@ def page(t):
     for i, key in enumerate(TRADE_ORDER):
         tr = T[key][t["code"]]
         index_rows += """
-          <li><a href="#%(dir)s"><span class="index-num">%(num)s</span><span class="index-title">%(title)s</span><span class="index-arrow" aria-hidden="true">→</span></a></li>""" % {
+          <li><a href="#%(dir)s"><span class="d-num">%(num)s</span><span class="d-title">%(title)s</span><span class="d-arrow" aria-hidden="true">&#8594;</span></a></li>""" % {
             "dir": T[key]["dir"], "num": "%02d" % (i + 1), "title": html.escape(tr["title"])}
 
     steps = ""
-    for s in t["steps"]:
+    for s_ in t["steps"]:
         steps += """
         <li class="step"><span class="step-n">%s</span><h3>%s</h3><p>%s</p></li>""" % (
-            s["n"], html.escape(s["title"]), html.escape(s["text"]))
+            ("%02d" % int(s_["n"])) if str(s_["n"]).isdigit() else s_["n"],
+            html.escape(s_["title"]), html.escape(s_["text"]))
 
     pending = "".join('<li><span>%s</span><em class="tag">%s</em></li>' % (html.escape(p), t["pending_tag"])
                       for p in t["pending"])
@@ -385,23 +385,32 @@ def page(t):
   <meta name="twitter:title" content="%(title)s">
   <meta name="twitter:description" content="%(desc)s">
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Assistant:wght@300;400;600&family=Cormorant+Garamond:wght@300;400;500&family=Frank+Ruhl+Libre:wght@300;400;500&family=Jost:wght@300;400;500&display=swap">
   <link rel="stylesheet" href="assets/style.css">
   <script type="application/ld+json">%(jsonld)s</script>
 </head>
 <body>
   <a class="skip-link" href="#main">%(skip)s</a>
 
+  <div class="utility">
+    <div class="wrap utility-inner">
+      %(langs)s
+      <p class="utility-note">%(utility_note)s</p>
+      <a class="utility-phone" href="tel:+972586781896"><bdi>%(phone)s</bdi></a>
+    </div>
+  </div>
+
   <header class="site-header" id="top">
     <div class="wrap header-inner">
       <a class="brand" href="%(file)s#top">
-        <span class="brand-mark" aria-hidden="true"></span>
-        <span class="brand-text"><strong>%(brand)s</strong><small>%(brand_sub)s</small></span>
+        <span class="brand-word">%(brand)s</span>
       </a>
       <nav class="main-nav" id="mainNav" aria-label="%(nav_aria)s">
         <ul>%(nav)s</ul>
       </nav>
       <div class="header-actions">
-        %(langs)s
         <a class="btn btn-primary btn-cta" href="%(wa)s" target="_blank" rel="noopener">%(waicon)s<span>%(cta_short)s</span></a>
         <button class="burger" type="button" aria-expanded="false" aria-controls="mainNav" aria-label="Menu" data-burger>
           <span></span><span></span><span></span>
@@ -412,21 +421,19 @@ def page(t):
 
   <main id="main">
     <section class="hero">
-      <div class="wrap hero-inner">
+      <div class="wrap">
         <p class="kicker">%(hero_eyebrow)s</p>
         <h1>%(hero_h1)s</h1>
         <p class="hero-lead">%(hero_lead)s</p>
         <div class="hero-actions">
-          <a class="btn btn-primary btn-lg" href="%(wa)s" target="_blank" rel="noopener">%(waicon)s<span>%(hero_cta)s</span></a>
-          <a class="btn btn-outline btn-lg" href="#%(first)s">%(hero_second)s</a>
+          <a class="btn btn-primary" href="%(wa)s" target="_blank" rel="noopener">%(waicon)s<span>%(hero_cta)s</span></a>
+          <a class="btn btn-quiet" href="#%(first)s">%(hero_second)s</a>
         </div>
         <p class="hero-area">%(pin)s<span>%(hero_area)s</span></p>
-
-        <div class="index-block">
-          <p class="kicker">%(index_label)s</p>
-          <ul class="index-list">%(index_rows)s
-          </ul>
-        </div>
+      </div>
+      <div class="wrap">
+        <ul class="domain-index">%(index_rows)s
+        </ul>
       </div>
     </section>
 %(trades)s
@@ -448,10 +455,10 @@ def page(t):
           <h2>%(contact_h2)s</h2>
           <p class="section-lead">%(contact_lead)s</p>
           <div class="contact-actions">
-            <a class="btn btn-primary btn-lg" href="%(wa)s" target="_blank" rel="noopener">%(waicon)s<span>%(cta)s</span></a>
-            <a class="btn btn-outline" href="tel:+972586781896"><bdi>%(call)s %(phone)s</bdi></a>
+            <a class="btn btn-primary" href="%(wa)s" target="_blank" rel="noopener">%(waicon)s<span>%(cta)s</span></a>
+            <a class="btn btn-quiet" href="tel:+972586781896"><bdi>%(call)s %(phone)s</bdi></a>
           </div>
-          <p class="contact-name"><strong>%(contact_name)s</strong> · %(contact_phone_label)s : <a href="tel:+972586781896"><bdi>%(phone)s</bdi></a></p>
+          <p class="contact-name"><strong>%(contact_name)s</strong> — %(contact_phone_label)s <a href="tel:+972586781896"><bdi>%(phone)s</bdi></a></p>
           <p class="contact-area">%(pin)s<span><strong>%(area_label)s</strong> %(hero_area)s</span></p>
         </div>
         <aside class="pending">
@@ -467,11 +474,25 @@ def page(t):
     <div class="wrap footer-inner">
       <div class="footer-brand">
         <strong>%(brand)s</strong>
-        <span>%(brand_sub)s</span>
+        <p class="footer-area">%(hero_area)s</p>
       </div>
-      <div class="footer-langs">%(langs)s</div>
+      <div class="footer-col">
+        <h3>%(footer_trades)s</h3>
+        <ul>%(footer_trade_links)s</ul>
+      </div>
+      <div class="footer-col">
+        <h3>%(footer_contact)s</h3>
+        <ul>
+          <li><a href="%(wa)s" target="_blank" rel="noopener">WhatsApp</a></li>
+          <li><a href="tel:+972586781896"><bdi>%(phone)s</bdi></a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h3>%(lang_aria)s</h3>
+        %(langs)s
+      </div>
       <p class="footer-note">%(footer_note)s</p>
-      <p class="footer-copy">© 2026 %(brand)s · %(footer_rights)s</p>
+      <p class="footer-copy">© 2026 %(brand)s — %(footer_rights)s</p>
     </div>
   </footer>
 
@@ -491,17 +512,21 @@ def page(t):
         "hero_h1": html.escape(t["hero_h1"]), "hero_lead": html.escape(t["hero_lead"]),
         "hero_cta": html.escape(t["hero_cta"]), "hero_second": html.escape(t["hero_second"]),
         "hero_area": html.escape(t["hero_area"]), "pin": ICONS["pin"], "first": T[TRADE_ORDER[0]]["dir"],
-        "index_label": html.escape(t["index_label"]), "index_rows": index_rows,
-        "trades": trades_html,
+        "utility_note": html.escape(t["utility_note"]), "phone": PHONE_DISPLAY,
+        "index_rows": index_rows, "trades": trades_html,
         "process_kicker": html.escape(t["process_kicker"]), "process_h2": html.escape(t["process_h2"]),
         "process_lead": html.escape(t["process_lead"]), "steps": steps,
         "contact_kicker": html.escape(t["contact_kicker"]), "contact_h2": html.escape(t["contact_h2"]),
         "contact_lead": html.escape(t["contact_lead"]), "cta": html.escape(t["cta"]),
-        "call": html.escape(t["call"]), "phone": PHONE_DISPLAY,
+        "call": html.escape(t["call"]),
         "contact_name": html.escape(t["contact_name"]), "contact_phone_label": html.escape(t["contact_phone_label"]),
         "area_label": html.escape(t["area_label"]),
         "pending_title": html.escape(t["pending_title"]), "pending_lead": html.escape(t["pending_lead"]),
         "pending": pending, "footer_note": html.escape(t["footer_note"]), "footer_rights": t["footer_rights"],
+        "footer_trades": html.escape(t["index_label"]), "footer_contact": html.escape(t["contact_kicker"]),
+        "footer_trade_links": "".join('<li><a href="#%s">%s</a></li>' % (T[k]["dir"], html.escape(T[k][t["code"]]["title"]))
+                                      for k in TRADE_ORDER),
+        "lang_aria": html.escape(t["lang_aria"]),
     }
 
 
