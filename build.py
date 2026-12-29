@@ -81,7 +81,13 @@ L["fr"] = {
     "wa_text": "Bonjour Ilan, j'ai vu le site JLM Design. J'aimerais un devis pour : ",
     "hero_eyebrow": "JLM Design · Jérusalem",
     "hero_h1": "Rideaux, meubles sur mesure et revêtements muraux",
-    "hero_lead": "Trois domaines, un seul artisan. On prend les mesures chez vous, on choisit les matières ensemble, et on pose. Vous écrivez sur WhatsApp, on cale une visite.",
+    "hero_lead": "Rideaux, meubles sur mesure et revêtements muraux : trois domaines, un seul artisan. On prend les mesures chez vous, on choisit les matières ensemble, et on pose.",
+    "slogan": "Toute cette beauté peut être chez vous.",
+    "reassurance": "Finitions soignées · Travail israélien",
+    "tagline": "Un seul appel et c'est fait.",
+    "signature": "Tailor made furniture & curtains",
+    "hero_alt": "Salon lumineux : grands rideaux voiliers blancs, canapé beige et parquet à chevrons",
+    "domain": "jerusalem-design.co.il",
     "hero_cta": "Écrire sur WhatsApp",
     "hero_second": "Voir les réalisations",
     "hero_area": "Jérusalem, et déplacements dans tout Israël",
@@ -131,7 +137,13 @@ L["en"] = {
     "wa_text": "Hello Ilan, I saw the JLM Design website. I'd like a quote for: ",
     "hero_eyebrow": "JLM Design · Jerusalem",
     "hero_h1": "Curtains, custom furniture and wall coverings",
-    "hero_lead": "Three trades, one craftsman. We measure at your home, choose the materials together, and fit them. Message on WhatsApp and we'll set up a visit.",
+    "hero_lead": "Curtains, custom furniture and wall coverings: three trades, one craftsman. We measure at your home, choose the materials together, and fit them.",
+    "slogan": "All this beauty can be yours.",
+    "reassurance": "Refined finishing · Israeli workmanship",
+    "tagline": "One call and it's done.",
+    "signature": "Tailor made furniture & curtains",
+    "hero_alt": "Bright living room: floor-to-ceiling white sheer curtains, beige sofa and chevron parquet",
+    "domain": "jerusalem-design.co.il",
     "hero_cta": "Message on WhatsApp",
     "hero_second": "See the projects",
     "hero_area": "Jerusalem, and anywhere in Israel",
@@ -181,7 +193,13 @@ L["he"] = {
     "wa_text": "שלום אילן, ראיתי את האתר של JLM Design. אשמח להצעת מחיר עבור: ",
     "hero_eyebrow": "JLM Design · ירושלים",
     "hero_h1": "וילונות, ריהוט בהתאמה אישית וחיפויי קירות",
-    "hero_lead": "שלושה תחומים, בעל מקצוע אחד. מודדים אצלכם בבית, בוחרים יחד את החומרים, ומתקינים. כותבים בוואטסאפ, וקובעים ביקור.",
+    "hero_lead": "וילונות, ריהוט בהתאמה אישית וחיפויי קיר: שלושה תחומים, בעל מקצוע אחד. מודדים אצלכם בבית, בוחרים יחד את החומרים, ומתקינים.",
+    "slogan": "כל היופי הזה יכול להיות אצלכם!",
+    "reassurance": "רמת גימור מוקפדת · עבודה ישראלית",
+    "tagline": "שיחה אחת וזה קורה.",
+    "signature": "Tailor made furniture & curtains",
+    "hero_alt": "סלון מואר: וילונות וואל לבנים מהרצפה עד התקרה, ספה בז' ופרקט בדוגמת שברון",
+    "domain": "jerusalem-design.co.il",
     "hero_cta": "לכתוב בוואטסאפ",
     "hero_second": "לעבודות",
     "hero_area": "ירושלים, ונסיעות בכל הארץ",
@@ -358,6 +376,7 @@ def page(t):
         "telephone": "+972586781896",
         "areaServed": [{"@type": "City", "name": "Jerusalem"}, {"@type": "Country", "name": "Israel"}],
         "knowsLanguage": ["fr", "he", "en"],
+        "slogan": t["slogan"],
         "makesOffer": [{"@type": "Offer", "itemOffered": {"@type": "Service", "name": T[k][t["code"]]["title"]}}
                        for k in TRADE_ORDER],
     }
@@ -384,7 +403,8 @@ def page(t):
   <meta name="twitter:card" content="summary">
   <meta name="twitter:title" content="%(title)s">
   <meta name="twitter:description" content="%(desc)s">
-  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="assets/favicon.png" sizes="64x64" type="image/png">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Assistant:wght@300;400;600&family=Cormorant+Garamond:wght@300;400;500&family=Frank+Ruhl+Libre:wght@300;400;500&family=Jost:wght@300;400;500&display=swap">
@@ -405,7 +425,8 @@ def page(t):
   <header class="site-header" id="top">
     <div class="wrap header-inner">
       <a class="brand" href="%(file)s#top">
-        <span class="brand-word">%(brand)s</span>
+        <img class="brand-mark" src="assets/logo-mark.png" alt="JLM Design" width="44" height="44">
+        <span class="brand-type" aria-hidden="true"><span class="brand-name">JLM</span><span class="brand-sub">Design</span></span>
       </a>
       <nav class="main-nav" id="mainNav" aria-label="%(nav_aria)s">
         <ul>%(nav)s</ul>
@@ -420,22 +441,25 @@ def page(t):
   </header>
 
   <main id="main">
-    <section class="hero">
-      <div class="wrap">
-        <p class="kicker">%(hero_eyebrow)s</p>
-        <h1>%(hero_h1)s</h1>
+    <section class="hero-photo">
+      <img class="hero-img" src="assets/hero-interieur.jpg" alt="%(hero_alt)s" width="1134" height="1512" fetchpriority="high">
+      <div class="hero-shade"></div>
+      <div class="wrap hero-inner">
+        <p class="kicker hero-kicker">%(hero_eyebrow)s</p>
+        <h1>%(slogan)s</h1>
         <p class="hero-lead">%(hero_lead)s</p>
         <div class="hero-actions">
-          <a class="btn btn-primary" href="%(wa)s" target="_blank" rel="noopener">%(waicon)s<span>%(hero_cta)s</span></a>
-          <a class="btn btn-quiet" href="#%(first)s">%(hero_second)s</a>
+          <a class="btn btn-invert" href="%(wa)s" target="_blank" rel="noopener">%(waicon)s<span>%(hero_cta)s</span></a>
+          <a class="btn btn-light-line" href="#%(first)s">%(hero_second)s</a>
         </div>
-        <p class="hero-area">%(pin)s<span>%(hero_area)s</span></p>
-      </div>
-      <div class="wrap">
-        <ul class="domain-index">%(index_rows)s
-        </ul>
+        <p class="hero-reassure">%(reassurance)s</p>
       </div>
     </section>
+
+    <div class="wrap">
+      <ul class="domain-index">%(index_rows)s
+      </ul>
+    </div>
 %(trades)s
 
     <section class="section section-alt" id="process">
@@ -473,7 +497,12 @@ def page(t):
   <footer class="site-footer">
     <div class="wrap footer-inner">
       <div class="footer-brand">
-        <strong>%(brand)s</strong>
+        <a class="brand brand-footer" href="%(file)s#top">
+          <img class="brand-mark" src="assets/logo-mark.png" alt="JLM Design" width="40" height="40">
+          <span class="brand-type" aria-hidden="true"><span class="brand-name">JLM</span><span class="brand-sub">Design</span></span>
+        </a>
+        <p class="footer-tagline">%(tagline)s</p>
+        <p class="footer-signature">%(signature)s</p>
         <p class="footer-area">%(hero_area)s</p>
       </div>
       <div class="footer-col">
@@ -485,6 +514,7 @@ def page(t):
         <ul>
           <li><a href="%(wa)s" target="_blank" rel="noopener">WhatsApp</a></li>
           <li><a href="tel:+972586781896"><bdi>%(phone)s</bdi></a></li>
+          <li class="footer-domain">%(domain)s</li>
         </ul>
       </div>
       <div class="footer-col">
@@ -509,7 +539,10 @@ def page(t):
         "skip": t["skip"], "brand": html.escape(t["brand"]), "brand_sub": html.escape(t["brand_sub"]),
         "nav_aria": t["nav_aria"], "nav": nav, "langs": lang_switch(t), "wa": wa_link(t), "waicon": WA_ICON,
         "cta_short": t["cta_short"], "hero_eyebrow": html.escape(t["hero_eyebrow"]),
-        "hero_h1": html.escape(t["hero_h1"]), "hero_lead": html.escape(t["hero_lead"]),
+        "hero_lead": html.escape(t["hero_lead"]), "slogan": html.escape(t["slogan"]),
+        "reassurance": html.escape(t["reassurance"]), "tagline": html.escape(t["tagline"]),
+        "signature": html.escape(t["signature"]), "hero_alt": html.escape(t["hero_alt"]),
+        "domain": html.escape(t["domain"]),
         "hero_cta": html.escape(t["hero_cta"]), "hero_second": html.escape(t["hero_second"]),
         "hero_area": html.escape(t["hero_area"]), "pin": ICONS["pin"], "first": T[TRADE_ORDER[0]]["dir"],
         "utility_note": html.escape(t["utility_note"]), "phone": PHONE_DISPLAY,
@@ -538,8 +571,6 @@ def main():
     for code, t in L.items():
         with open(os.path.join(OUT, t["file"]), "w", encoding="utf-8") as f:
             f.write(page(t))
-    with open(os.path.join(OUT, "assets", "favicon.svg"), "w", encoding="utf-8") as f:
-        f.write(FAVICON)
     print("generated:", ", ".join(t["file"] for t in L.values()))
 
 
