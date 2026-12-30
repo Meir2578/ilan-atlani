@@ -3,7 +3,15 @@
 Site de l'activité d'Ilan Atlani : rideaux sur mesure, meubles sur mesure et revêtements muraux intérieurs.
 Basé à Jérusalem, déplacements dans tout Israël. Contact WhatsApp : 058 678 1896.
 
-Identité : fond blanc, couleur de marque `#054080` (titres, boutons, liens).
+## Langage visuel
+
+Sombre et plein écran, à la manière des sites montrés par Meir le 30 décembre 2026 :
+fond nuit (`#05070b`), héros photo plein écran, très gros titres (`Archivo`), bandeau défilant,
+sections éditoriales à filets fins, révélations au scroll, une section claire (papier `#f2efe9`)
+pour casser le rythme. Le bleu de la marque (`#054080`) reste l'accent : filets, numéros, boutons.
+
+Aucune librairie : animations en CSS, `IntersectionObserver` dans `assets/site.js`, images
+compressées et `loading="lazy"` hors héros. Le site doit rester rapide sur un Galaxy S10+.
 
 ## Structure
 
@@ -11,8 +19,9 @@ Identité : fond blanc, couleur de marque `#054080` (titres, boutons, liens).
 - `en.html` — version anglaise
 - `he.html` — version hébraïque (RTL)
 - `assets/style.css` — styles communs, propriétés logiques (compatibles RTL)
-- `assets/site.js` — détection de la langue du visiteur, mémorisation du choix manuel, menu mobile
-- `assets/favicon.svg`
+- `assets/site.js` — détection de la langue, mémorisation du choix, menu mobile, révélations, parallaxe
+- `assets/hero-wide.jpg` / `assets/hero-tall.jpg` — photo d'ouverture, recadrée pour ordinateur et téléphone
+- `assets/hero-interieur.jpg` — photo d'origine (non chargée par les pages)
 - `build.py` — génère les trois pages depuis un seul jeu de contenus (les trois langues sont dans le même fichier pour ne pas diverger)
 - `content/projects/` — les photos de réalisations, un dossier par domaine
 

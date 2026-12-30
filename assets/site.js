@@ -1,59 +1,100 @@
-/* JLM Design — language routing and mobile menu */
+/* JLM Design — langue, menu mobile, révélations au scroll.
+   Aucune librairie. IntersectionObserver + requestAnimationFrame seulement. */
 (function () {
   "use strict";
 
   var KEY = "jlm-lang";
   var root = document.documentElement;
   var pageLang = root.getAttribute("lang") || "fr";
+  var reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
-  function remember(code) {
-    try { localStorage.setItem(KEY, code); } catch (e) {}
-  }
-  function remembered() {
-    try { return localStorage.getItem(KEY); } catch (e) { return null; }
-  }
+  function remember(code) { try { localStorage.setItem(KEY, code); } catch (e) {} }
+  function remembered() { try { return localStorage.getItem(KEY); } catch (e) { return null; } }
 
-  // A manual switch pins the choice, so auto-detection stops overriding it.
-  var switches = document.querySelectorAll('.langs a[hreflang]');
+  /* ---- bascule de langue : le choix manuel est mémorisé ---- */
+  var switches = document.querySelectorAll(".langs a[hreflang]");
   for (var i = 0; i < switches.length; i++) {
     switches[i].addEventListener("click", function () {
       remember(this.getAttribute("hreflang"));
     });
   }
 
-  // On the French entry page only: follow the phone's language once.
+  /* ---- page d'entrée française : suivre la langue du téléphone, une fois ---- */
   if (pageLang === "fr" && !remembered()) {
-    var list = navigator.languages && navigator.languages.length ? navigator.languages : [navigator.language || ""];
+    var list = (navigator.languages && navigator.languages.length) ? navigator.languages : [navigator.language || ""];
     for (var j = 0; j < list.length; j++) {
       var tag = String(list[j]).toLowerCase();
-      if (tag.indexOf("he") === 0 || tag.indexOf("iw") === 0) {
-        remember("he");
-        location.replace("he.html");
-        return;
-      }
-      if (tag.indexOf("en") === 0) {
-        remember("en");
-        location.replace("en.html");
-        return;
-      }
+      if (tag.indexOf("he") === 0 || tag.indexOf("iw") === 0) { remember("he"); location.replace("he.html"); return; }
+      if (tag.indexOf("en") === 0) { remember("en"); location.replace("en.html"); return; }
       if (tag.indexOf("fr") === 0) { break; }
     }
   }
 
-  // Mobile menu
-  var header = document.querySelector(".site-header");
+  /* ---- menu mobile ---- */
   var burger = document.querySelector("[data-burger]");
-  if (header && burger) {
+  var nav = document.getElementById("nav");
+  function closeNav() {
+    document.body.classList.remove("nav-open");
+    if (burger) { burger.setAttribute("aria-expanded", "false"); }
+  }
+  if (burger) {
     burger.addEventListener("click", function () {
-      var open = header.classList.toggle("nav-open");
+      var open = document.body.classList.toggle("nav-open");
       burger.setAttribute("aria-expanded", open ? "true" : "false");
     });
-    var links = header.querySelectorAll(".main-nav a");
-    for (var k = 0; k < links.length; k++) {
-      links[k].addEventListener("click", function () {
-        header.classList.remove("nav-open");
-        burger.setAttribute("aria-expanded", "false");
-      });
+    if (nav) {
+      var links = nav.querySelectorAll("a");
+      for (var k = 0; k < links.length; k++) {
+        links[k].addEventListener("click", closeNav);
+      }
     }
+    document.addEventListener("keydown", function (e) {
+      if (e.key === "Escape") { closeNav(); }
+    });
+  }
+
+  /* ---- en-tête collant, barre de progression, parallaxe du héros ---- */
+  var hdr = document.querySelector("[data-hdr]");
+  var prog = document.querySelector(".bar i");
+  var media = document.querySelector("[data-hero-media]");
+  var hero = document.querySelector(".hero");
+  var ticking = false;
+
+  function frame() {
+    ticking = false;
+    var y = window.pageYOffset || document.documentElement.scrollTop || 0;
+
+    if (hdr) { hdr.classList.toggle("is-stuck", y > 40); }
+
+    if (prog) {
+      var span = document.documentElement.scrollHeight - window.innerHeight;
+      prog.style.width = (span > 0 ? Math.min(100, (y / span) * 100) : 0) + "%";
+    }
+
+    if (media && hero && !reduce && window.innerWidth > 760 && y < hero.offsetHeight + 200) {
+      media.style.transform = "translate3d(0," + Math.min(y * 0.14, 70).toFixed(1) + "px,0)";
+    }
+  }
+  function onScroll() {
+    if (!ticking) { ticking = true; window.requestAnimationFrame(frame); }
+  }
+  window.addEventListener("scroll", onScroll, { passive: true });
+  window.addEventListener("resize", onScroll);
+  frame();
+
+  /* ---- révélations ---- */
+  var targets = [].slice.call(document.querySelectorAll("[data-rv], .hero-title"));
+  if ("IntersectionObserver" in window && !reduce) {
+    var io = new IntersectionObserver(function (entries) {
+      for (var n = 0; n < entries.length; n++) {
+        if (entries[n].isIntersecting) {
+          entries[n].target.classList.add("is-in");
+          io.unobserve(entries[n].target);
+        }
+      }
+    }, { rootMargin: "0px 0px -6% 0px", threshold: 0.06 });
+    for (var m = 0; m < targets.length; m++) { io.observe(targets[m]); }
+  } else {
+    for (var p = 0; p < targets.length; p++) { targets[p].classList.add("is-in"); }
   }
 })();
