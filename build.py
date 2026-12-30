@@ -12,7 +12,7 @@ OUT = os.path.dirname(os.path.abspath(__file__))
 SITE = "https://meir2578.github.io/ilan-atlani/"
 WA = "972586781896"
 PHONE_DISPLAY = "058 678 1896"
-PLACEHOLDERS_PER_GALLERY = 3
+PLACEHOLDERS_PER_GALLERY = 4
 
 # domaines : dossier de contenu -> identifiant d'ancre
 TRADE_ORDER = ["rideaux", "meubles", "rembourrage"]
@@ -20,45 +20,45 @@ TRADE_ORDER = ["rideaux", "meubles", "rembourrage"]
 T = {
     "rideaux": {
         "dir": "rideaux", "icon": "curtain",
-        "fr": {"title": "Rideaux",
+        "fr": {"title": "Rideaux", "short": "Rideaux", "line": "Le tissu tombe droit.",
                "text": "Vos fenêtres ont leur lumière, leurs angles, leurs problèmes. On prend les mesures chez vous, on choisit le tissu ensemble, on coud et on pose. Le rideau tombe droit, la pièce change.",
                "items": ["Mesures prises chez vous", "Tissu et finitions choisis ensemble", "Confection à l'atelier", "Pose et derniers réglages"],
                "gallery": "Réalisations — rideaux", "cta": "Un devis pour des rideaux", "wa": "des rideaux"},
-        "en": {"title": "Curtains",
+        "en": {"title": "Curtains", "short": "Curtains", "line": "The fabric falls straight.",
                "text": "Your windows have their own light, their own awkward corners. We measure at your place, pick the fabric with you, sew it and hang it. The curtain falls straight and the room changes.",
                "items": ["Measured in your home", "Fabric and finishes chosen together", "Sewn in the workshop", "Hung and adjusted"],
                "gallery": "Projects — curtains", "cta": "A quote for curtains", "wa": "curtains"},
-        "he": {"title": "וילונות",
+        "he": {"title": "וילונות", "short": "וילונות", "line": "הבד נופל ישר.",
                "text": "וילונות תפורים למידות של החלונות שלכם: בד שנבחר יחד, נפילה מדויקת, התקנה נקייה.",
                "items": ["מדידה בבית הלקוח", "בחירת בד וגימורים", "תפירה לפי מידה", "התקנה וכיוונים"],
                "gallery": "עבודות — וילונות", "cta": "הצעת מחיר לווילונות", "wa": "וילונות"},
     },
     "meubles": {
         "dir": "meubles", "icon": "furniture",
-        "fr": {"title": "Meubles sur mesure",
+        "fr": {"title": "Meubles sur mesure", "short": "Meubles", "line": "Un meuble pour ce mur.",
                "text": "Un mur trop long, un angle perdu, un renfoncement qui ne sert à rien : on dessine le meuble pour cet endroit précis, à vos centimètres, dans la finition que vous voulez.",
                "items": ["Dimensions relevées sur place", "Plan dessiné pour la pièce", "Fabrication aux mesures", "Livraison et installation"],
                "gallery": "Réalisations — meubles", "cta": "Un devis pour un meuble", "wa": "un meuble sur mesure"},
-        "en": {"title": "Custom furniture",
+        "en": {"title": "Custom furniture", "short": "Furniture", "line": "Built for that wall.",
                "text": "A wall too long, a corner going to waste, an alcove that holds nothing: we draw the piece for that exact spot, down to your centimetres, in the finish you want.",
                "items": ["Measured on site", "Drawn for the room", "Built to measure", "Delivered and installed"],
                "gallery": "Projects — furniture", "cta": "A quote for furniture", "wa": "custom furniture"},
-        "he": {"title": "ריהוט בהתאמה אישית",
+        "he": {"title": "ריהוט בהתאמה אישית", "short": "ריהוט", "line": "רהיט לקיר הזה.",
                "text": "רהיט שמתאים לחדר, ולא ההפך. מתוכנן למידות שלכם, לקיר, לפינה או לגומחה.",
                "items": ["תכנון ומידות במקום", "ייצור לפי מידות החלל", "גימורים שנבחרים יחד", "אספקה והתקנה"],
                "gallery": "עבודות — ריהוט", "cta": "הצעת מחיר לריהוט", "wa": "רהיט בהתאמה אישית"},
     },
     "rembourrage": {
         "dir": "rembourrage", "icon": "upholstery",
-        "fr": {"title": "Rembourrage",
+        "fr": {"title": "Rembourrage", "short": "Rembourrage", "line": "Du neuf sur du vieux.",
                "text": "Le fauteuil de famille, la banquette du salon : on les démonte, on refait le garnissage, on les rhabille dans un tissu neuf. Ils repartent pour des années.",
                "items": ["Le meuble examiné, le garnissage ausculté", "Tissu choisi ensemble", "Rembourrage et couture à l'atelier", "Meuble repris et rapporté"],
                "gallery": "Réalisations — rembourrage", "cta": "Un devis pour un rembourrage", "wa": "un rembourrage"},
-        "en": {"title": "Upholstery",
+        "en": {"title": "Upholstery", "short": "Upholstery", "line": "New cloth, old frame.",
                "text": "The chair that came from your grandparents, the bench that has gone soft: we strip it down, rebuild the padding, cover it in new fabric. It goes back into the room for years.",
                "items": ["Piece checked, padding opened up", "Fabric chosen together", "Upholstered and sewn in the workshop", "Brought back and put in place"],
                "gallery": "Projects — upholstery", "cta": "A quote for upholstery", "wa": "upholstery"},
-        "he": {"title": "ריפוד",
+        "he": {"title": "ריפוד", "short": "ריפוד", "line": "בד חדש, רהיט ותיק.",
                "text": "כיסא שעבר הרבה, ספסל שהתרכך: מפרקים את הרהיט, מחדשים את הריפוד ומלבישים אותו בבד חדש.",
                "items": ["בדיקת הרהיט והריפוד", "בחירת בד יחד", "ריפוד ותפירה בבית המלאכה", "החזרת הרהיט"],
                "gallery": "עבודות — ריפוד", "cta": "הצעת מחיר לריפוד", "wa": "ריפוד"},
@@ -346,34 +346,53 @@ def gallery(key, t):
 
 
 def trade_panel(i, key, t):
+    """Un ecran par metier : fond plein, mot geant derriere, cartes qui defilent devant."""
     tr = T[key][t["code"]]
+    d = T[key]["dir"]
     num = "%02d" % (i + 1)
+    hidden = "" if i == 0 else " hidden"
+
+    projects = load_projects(d)
+    cards = []
+    total = max(PLACEHOLDERS_PER_GALLERY, len(projects))
+    for j in range(total):
+        if j < len(projects) and projects[j]["image"]:
+            cap = html.escape((projects[j]["caption"] or {}).get(t["code"], "") or "")
+            cards.append('<article class="card"><img src="%s" alt="%s" loading="lazy" decoding="async" width="900" height="1125"><p class="card-cap">%s</p></article>'
+                         % (html.escape(projects[j]["image"]), cap, cap))
+        else:
+            cards.append('<article class="card card--empty"><span class="card-n">%02d</span><span class="card-cam">%s</span><span class="card-l">%s</span></article>'
+                         % (j + 1, ICONS["camera"], html.escape(t["photo_pending"])))
+
     specs = "".join(
         '<li data-rv style="--d:%dms"><span class="sp-n">%02d</span><span class="sp-t">%s</span></li>'
         % (80 + j * 70, j + 1, html.escape(s)) for j, s in enumerate(tr["items"]))
-    gal, note = gallery(key, t)
-    hidden = "" if i == 0 else " hidden"
+    dots = "".join('<button class="dot-b" type="button" aria-label="%02d" data-dot="%d"></button>' % (j + 1, j)
+                   for j in range(total))
+
     return """
-      <div class="panel" id="panel-%(dir)s" role="tabpanel" aria-labelledby="tab-%(dir)s" data-panel="%(dir)s"%(hidden)s>
-        <div class="trade-head">
+    <div class="panel panel--%(key)s" id="panel-%(dir)s" role="tabpanel" aria-labelledby="tab-%(dir)s" data-panel="%(dir)s"%(hidden)s>
+      <span class="panel-word" aria-hidden="true">%(title)s</span>
+      <div class="wrap panel-in">
+        <div class="panel-head">
           %(kicker)s
-          <h2 class="trade-title" data-rv style="--d:60ms">%(title)s</h2>
-          <p class="trade-text" data-rv style="--d:140ms">%(text)s</p>
+          <h2 class="panel-line" data-rv>%(line)s</h2>
+          <p class="panel-text" data-rv style="--d:120ms">%(text)s</p>
         </div>
-        <div class="trade-body">
-          <div class="trade-col">
-            <ul class="specs">%(specs)s</ul>
-            <p class="trade-cta" data-rv><a class="link-cta" href="%(wa)s" target="_blank" rel="noopener">%(cta)s%(arw)s</a></p>
-          </div>
-          <div class="gal">
-            <div class="gal-grid">%(gal)s</div>
-            %(note)s
-          </div>
+        <div class="cards-wrap" data-cards>
+          <div class="cards">%(cards)s</div>
+          <div class="dots" data-dots>%(dots)s</div>
         </div>
-      </div>""" % {
-        "dir": T[key]["dir"], "hidden": hidden, "kicker": kicker(num, t["section_kicker"]),
-        "title": html.escape(tr["title"]), "text": html.escape(tr["text"]), "specs": specs,
-        "gal": gal, "note": note, "wa": wa_link(t, tr["wa"]), "cta": html.escape(tr["cta"]), "arw": ARW,
+        <div class="panel-foot">
+          <ul class="specs">%(specs)s</ul>
+          <p class="trade-cta" data-rv><a class="link-cta" href="%(wa)s" target="_blank" rel="noopener">%(cta)s%(arw)s</a></p>
+        </div>
+      </div>
+    </div>""" % {
+        "key": key, "dir": d, "hidden": hidden, "kicker": kicker(num, t["section_kicker"]),
+        "title": html.escape(tr["title"]), "line": html.escape(tr["line"]),
+        "text": html.escape(tr["text"]), "cards": "".join(cards), "dots": dots, "specs": specs,
+        "wa": wa_link(t, tr["wa"]), "cta": html.escape(tr["cta"]), "arw": ARW,
     }
 
 
@@ -388,15 +407,17 @@ def trades_tabs(t):
             ' aria-selected="%s" tabindex="%s" data-tab="%s">'
             '<span class="tab-n">%02d</span><span class="tab-t">%s</span></button>'
             % (d, d, "true" if i == 0 else "false", "0" if i == 0 else "-1", d, i + 1,
-               html.escape(tr["title"])))
+               html.escape(tr["short"])))
         panels.append(trade_panel(i, key, t))
     return """
     <section class="trades" id="metiers">
-      <div class="wrap">
-        %s
-        <div class="tabs" role="tablist" aria-label="%s">%s</div>
-        <div class="panels">%s</div>
+      <div class="trades-top">
+        <div class="wrap">
+          %s
+          <div class="tabs" role="tablist" aria-label="%s">%s</div>
+        </div>
       </div>
+      <div class="panels">%s</div>
     </section>""" % (kicker("", t["index_label"]), html.escape(t["index_label"]), "".join(tabs), "".join(panels))
 
 

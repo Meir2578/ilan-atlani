@@ -73,6 +73,7 @@
         if (show) {
           var rv = panels[b].querySelectorAll("[data-rv]");
           for (var c = 0; c < rv.length; c++) { rv[c].classList.add("is-in"); }
+          if (markers[dir]) { setTimeout(markers[dir], 60); }
         }
       }
     }
@@ -89,6 +90,41 @@
         if (n) { e.preventDefault(); activate(n.getAttribute("data-tab"), true); }
       });
     }
+
+    /* ---- points de pagination sous les cartes ---- */
+    var markers = {};
+    function wireCards(panel) {
+      var wrap = panel.querySelector("[data-cards]");
+      if (!wrap) { return; }
+      var track = wrap.querySelector(".cards");
+      var dots = [].slice.call(wrap.querySelectorAll(".dot-b"));
+      if (!track || !dots.length) { return; }
+      function mark() {
+        var cards = [].slice.call(track.querySelectorAll(".card"));
+        if (!cards.length) { return; }
+        var base = cards[0].getBoundingClientRect().left;
+        var idx = 0, best = Infinity;
+        for (var i = 0; i < cards.length; i++) {
+          var dd = Math.abs(cards[i].getBoundingClientRect().left - base);
+          if (dd < best) { best = dd; idx = i; }
+        }
+        for (var k = 0; k < dots.length; k++) { dots[k].classList.toggle("is-on", k === idx); }
+      }
+      markers[panel.getAttribute("data-panel")] = mark;
+      track.addEventListener("scroll", function () {
+        if (track._t) { return; }
+        track._t = setTimeout(function () { track._t = null; mark(); }, 90);
+      }, { passive: true });
+      for (var j = 0; j < dots.length; j++) {
+        dots[j].addEventListener("click", function () {
+          var n = parseInt(this.getAttribute("data-dot"), 10) || 0;
+          var cards = [].slice.call(track.querySelectorAll(".card"));
+          if (cards[n]) { cards[n].scrollIntoView({ block: "nearest", inline: "start", behavior: "smooth" }); }
+        });
+      }
+      mark();
+    }
+    for (var wp = 0; wp < panels.length; wp++) { wireCards(panels[wp]); }
 
     var gotos = document.querySelectorAll("[data-goto]");
     for (var g = 0; g < gotos.length; g++) {

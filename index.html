@@ -84,62 +84,67 @@
 
     
     <section class="trades" id="metiers">
-      <div class="wrap">
-        <p class="kicker" data-rv><span class="kicker-t">Les trois métiers</span></p>
-        <div class="tabs" role="tablist" aria-label="Les trois métiers"><button class="tab" type="button" role="tab" id="tab-rideaux" aria-controls="panel-rideaux" aria-selected="true" tabindex="0" data-tab="rideaux"><span class="tab-n">01</span><span class="tab-t">Rideaux</span></button><button class="tab" type="button" role="tab" id="tab-meubles" aria-controls="panel-meubles" aria-selected="false" tabindex="-1" data-tab="meubles"><span class="tab-n">02</span><span class="tab-t">Meubles sur mesure</span></button><button class="tab" type="button" role="tab" id="tab-rembourrage" aria-controls="panel-rembourrage" aria-selected="false" tabindex="-1" data-tab="rembourrage"><span class="tab-n">03</span><span class="tab-t">Rembourrage</span></button></div>
-        <div class="panels">
-      <div class="panel" id="panel-rideaux" role="tabpanel" aria-labelledby="tab-rideaux" data-panel="rideaux">
-        <div class="trade-head">
+      <div class="trades-top">
+        <div class="wrap">
+          <p class="kicker" data-rv><span class="kicker-t">Les trois métiers</span></p>
+          <div class="tabs" role="tablist" aria-label="Les trois métiers"><button class="tab" type="button" role="tab" id="tab-rideaux" aria-controls="panel-rideaux" aria-selected="true" tabindex="0" data-tab="rideaux"><span class="tab-n">01</span><span class="tab-t">Rideaux</span></button><button class="tab" type="button" role="tab" id="tab-meubles" aria-controls="panel-meubles" aria-selected="false" tabindex="-1" data-tab="meubles"><span class="tab-n">02</span><span class="tab-t">Meubles</span></button><button class="tab" type="button" role="tab" id="tab-rembourrage" aria-controls="panel-rembourrage" aria-selected="false" tabindex="-1" data-tab="rembourrage"><span class="tab-n">03</span><span class="tab-t">Rembourrage</span></button></div>
+        </div>
+      </div>
+      <div class="panels">
+    <div class="panel panel--rideaux" id="panel-rideaux" role="tabpanel" aria-labelledby="tab-rideaux" data-panel="rideaux">
+      <span class="panel-word" aria-hidden="true">Rideaux</span>
+      <div class="wrap panel-in">
+        <div class="panel-head">
           <p class="kicker" data-rv><span class="kicker-n">01</span><span class="kicker-t">Métier</span></p>
-          <h2 class="trade-title" data-rv style="--d:60ms">Rideaux</h2>
-          <p class="trade-text" data-rv style="--d:140ms">Vos fenêtres ont leur lumière, leurs angles, leurs problèmes. On prend les mesures chez vous, on choisit le tissu ensemble, on coud et on pose. Le rideau tombe droit, la pièce change.</p>
+          <h2 class="panel-line" data-rv>Le tissu tombe droit.</h2>
+          <p class="panel-text" data-rv style="--d:120ms">Vos fenêtres ont leur lumière, leurs angles, leurs problèmes. On prend les mesures chez vous, on choisit le tissu ensemble, on coud et on pose. Le rideau tombe droit, la pièce change.</p>
         </div>
-        <div class="trade-body">
-          <div class="trade-col">
-            <ul class="specs"><li data-rv style="--d:80ms"><span class="sp-n">01</span><span class="sp-t">Mesures prises chez vous</span></li><li data-rv style="--d:150ms"><span class="sp-n">02</span><span class="sp-t">Tissu et finitions choisis ensemble</span></li><li data-rv style="--d:220ms"><span class="sp-n">03</span><span class="sp-t">Confection à l&#x27;atelier</span></li><li data-rv style="--d:290ms"><span class="sp-n">04</span><span class="sp-t">Pose et derniers réglages</span></li></ul>
-            <p class="trade-cta" data-rv><a class="link-cta" href="https://wa.me/972586781896?text=Bonjour%20Ilan%2C%20j%27ai%20vu%20le%20site%20JLM%20Design.%20J%27aimerais%20un%20devis%20pour%20%3A%20des%20rideaux" target="_blank" rel="noopener">Un devis pour des rideaux<span class="arw" aria-hidden="true">&#8594;</span></a></p>
-          </div>
-          <div class="gal">
-            <div class="gal-grid"><figure class="tile tile--empty t1" data-rv style="--d:120ms"><span class="tile-i">01</span><span class="tile-cam"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10.5h5l2-3h10l2 3h5V25H4z"/><circle cx="16" cy="17.5" r="4.5"/></svg></span><span class="tile-l">Photo à venir</span></figure><figure class="tile tile--empty t2" data-rv style="--d:210ms"><span class="tile-i">02</span><span class="tile-cam"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10.5h5l2-3h10l2 3h5V25H4z"/><circle cx="16" cy="17.5" r="4.5"/></svg></span><span class="tile-l">Photo à venir</span></figure><figure class="tile tile--empty t3" data-rv style="--d:300ms"><span class="tile-i">03</span><span class="tile-cam"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10.5h5l2-3h10l2 3h5V25H4z"/><circle cx="16" cy="17.5" r="4.5"/></svg></span><span class="tile-l">Photo à venir</span></figure></div>
-            <p class="gal-note" data-rv>Les photos arrivent au fur et à mesure. Cet emplacement provisoire est prêt à les recevoir.</p>
-          </div>
+        <div class="cards-wrap" data-cards>
+          <div class="cards"><article class="card card--empty"><span class="card-n">01</span><span class="card-cam"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10.5h5l2-3h10l2 3h5V25H4z"/><circle cx="16" cy="17.5" r="4.5"/></svg></span><span class="card-l">Photo à venir</span></article><article class="card card--empty"><span class="card-n">02</span><span class="card-cam"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10.5h5l2-3h10l2 3h5V25H4z"/><circle cx="16" cy="17.5" r="4.5"/></svg></span><span class="card-l">Photo à venir</span></article><article class="card card--empty"><span class="card-n">03</span><span class="card-cam"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10.5h5l2-3h10l2 3h5V25H4z"/><circle cx="16" cy="17.5" r="4.5"/></svg></span><span class="card-l">Photo à venir</span></article><article class="card card--empty"><span class="card-n">04</span><span class="card-cam"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10.5h5l2-3h10l2 3h5V25H4z"/><circle cx="16" cy="17.5" r="4.5"/></svg></span><span class="card-l">Photo à venir</span></article></div>
+          <div class="dots" data-dots><button class="dot-b" type="button" aria-label="01" data-dot="0"></button><button class="dot-b" type="button" aria-label="02" data-dot="1"></button><button class="dot-b" type="button" aria-label="03" data-dot="2"></button><button class="dot-b" type="button" aria-label="04" data-dot="3"></button></div>
+        </div>
+        <div class="panel-foot">
+          <ul class="specs"><li data-rv style="--d:80ms"><span class="sp-n">01</span><span class="sp-t">Mesures prises chez vous</span></li><li data-rv style="--d:150ms"><span class="sp-n">02</span><span class="sp-t">Tissu et finitions choisis ensemble</span></li><li data-rv style="--d:220ms"><span class="sp-n">03</span><span class="sp-t">Confection à l&#x27;atelier</span></li><li data-rv style="--d:290ms"><span class="sp-n">04</span><span class="sp-t">Pose et derniers réglages</span></li></ul>
+          <p class="trade-cta" data-rv><a class="link-cta" href="https://wa.me/972586781896?text=Bonjour%20Ilan%2C%20j%27ai%20vu%20le%20site%20JLM%20Design.%20J%27aimerais%20un%20devis%20pour%20%3A%20des%20rideaux" target="_blank" rel="noopener">Un devis pour des rideaux<span class="arw" aria-hidden="true">&#8594;</span></a></p>
         </div>
       </div>
-      <div class="panel" id="panel-meubles" role="tabpanel" aria-labelledby="tab-meubles" data-panel="meubles" hidden>
-        <div class="trade-head">
+    </div>
+    <div class="panel panel--meubles" id="panel-meubles" role="tabpanel" aria-labelledby="tab-meubles" data-panel="meubles" hidden>
+      <span class="panel-word" aria-hidden="true">Meubles sur mesure</span>
+      <div class="wrap panel-in">
+        <div class="panel-head">
           <p class="kicker" data-rv><span class="kicker-n">02</span><span class="kicker-t">Métier</span></p>
-          <h2 class="trade-title" data-rv style="--d:60ms">Meubles sur mesure</h2>
-          <p class="trade-text" data-rv style="--d:140ms">Un mur trop long, un angle perdu, un renfoncement qui ne sert à rien : on dessine le meuble pour cet endroit précis, à vos centimètres, dans la finition que vous voulez.</p>
+          <h2 class="panel-line" data-rv>Un meuble pour ce mur.</h2>
+          <p class="panel-text" data-rv style="--d:120ms">Un mur trop long, un angle perdu, un renfoncement qui ne sert à rien : on dessine le meuble pour cet endroit précis, à vos centimètres, dans la finition que vous voulez.</p>
         </div>
-        <div class="trade-body">
-          <div class="trade-col">
-            <ul class="specs"><li data-rv style="--d:80ms"><span class="sp-n">01</span><span class="sp-t">Dimensions relevées sur place</span></li><li data-rv style="--d:150ms"><span class="sp-n">02</span><span class="sp-t">Plan dessiné pour la pièce</span></li><li data-rv style="--d:220ms"><span class="sp-n">03</span><span class="sp-t">Fabrication aux mesures</span></li><li data-rv style="--d:290ms"><span class="sp-n">04</span><span class="sp-t">Livraison et installation</span></li></ul>
-            <p class="trade-cta" data-rv><a class="link-cta" href="https://wa.me/972586781896?text=Bonjour%20Ilan%2C%20j%27ai%20vu%20le%20site%20JLM%20Design.%20J%27aimerais%20un%20devis%20pour%20%3A%20un%20meuble%20sur%20mesure" target="_blank" rel="noopener">Un devis pour un meuble<span class="arw" aria-hidden="true">&#8594;</span></a></p>
-          </div>
-          <div class="gal">
-            <div class="gal-grid"><figure class="tile tile--empty t1" data-rv style="--d:120ms"><span class="tile-i">01</span><span class="tile-cam"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10.5h5l2-3h10l2 3h5V25H4z"/><circle cx="16" cy="17.5" r="4.5"/></svg></span><span class="tile-l">Photo à venir</span></figure><figure class="tile tile--empty t2" data-rv style="--d:210ms"><span class="tile-i">02</span><span class="tile-cam"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10.5h5l2-3h10l2 3h5V25H4z"/><circle cx="16" cy="17.5" r="4.5"/></svg></span><span class="tile-l">Photo à venir</span></figure><figure class="tile tile--empty t3" data-rv style="--d:300ms"><span class="tile-i">03</span><span class="tile-cam"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10.5h5l2-3h10l2 3h5V25H4z"/><circle cx="16" cy="17.5" r="4.5"/></svg></span><span class="tile-l">Photo à venir</span></figure></div>
-            <p class="gal-note" data-rv>Les photos arrivent au fur et à mesure. Cet emplacement provisoire est prêt à les recevoir.</p>
-          </div>
+        <div class="cards-wrap" data-cards>
+          <div class="cards"><article class="card card--empty"><span class="card-n">01</span><span class="card-cam"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10.5h5l2-3h10l2 3h5V25H4z"/><circle cx="16" cy="17.5" r="4.5"/></svg></span><span class="card-l">Photo à venir</span></article><article class="card card--empty"><span class="card-n">02</span><span class="card-cam"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10.5h5l2-3h10l2 3h5V25H4z"/><circle cx="16" cy="17.5" r="4.5"/></svg></span><span class="card-l">Photo à venir</span></article><article class="card card--empty"><span class="card-n">03</span><span class="card-cam"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10.5h5l2-3h10l2 3h5V25H4z"/><circle cx="16" cy="17.5" r="4.5"/></svg></span><span class="card-l">Photo à venir</span></article><article class="card card--empty"><span class="card-n">04</span><span class="card-cam"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10.5h5l2-3h10l2 3h5V25H4z"/><circle cx="16" cy="17.5" r="4.5"/></svg></span><span class="card-l">Photo à venir</span></article></div>
+          <div class="dots" data-dots><button class="dot-b" type="button" aria-label="01" data-dot="0"></button><button class="dot-b" type="button" aria-label="02" data-dot="1"></button><button class="dot-b" type="button" aria-label="03" data-dot="2"></button><button class="dot-b" type="button" aria-label="04" data-dot="3"></button></div>
+        </div>
+        <div class="panel-foot">
+          <ul class="specs"><li data-rv style="--d:80ms"><span class="sp-n">01</span><span class="sp-t">Dimensions relevées sur place</span></li><li data-rv style="--d:150ms"><span class="sp-n">02</span><span class="sp-t">Plan dessiné pour la pièce</span></li><li data-rv style="--d:220ms"><span class="sp-n">03</span><span class="sp-t">Fabrication aux mesures</span></li><li data-rv style="--d:290ms"><span class="sp-n">04</span><span class="sp-t">Livraison et installation</span></li></ul>
+          <p class="trade-cta" data-rv><a class="link-cta" href="https://wa.me/972586781896?text=Bonjour%20Ilan%2C%20j%27ai%20vu%20le%20site%20JLM%20Design.%20J%27aimerais%20un%20devis%20pour%20%3A%20un%20meuble%20sur%20mesure" target="_blank" rel="noopener">Un devis pour un meuble<span class="arw" aria-hidden="true">&#8594;</span></a></p>
         </div>
       </div>
-      <div class="panel" id="panel-rembourrage" role="tabpanel" aria-labelledby="tab-rembourrage" data-panel="rembourrage" hidden>
-        <div class="trade-head">
+    </div>
+    <div class="panel panel--rembourrage" id="panel-rembourrage" role="tabpanel" aria-labelledby="tab-rembourrage" data-panel="rembourrage" hidden>
+      <span class="panel-word" aria-hidden="true">Rembourrage</span>
+      <div class="wrap panel-in">
+        <div class="panel-head">
           <p class="kicker" data-rv><span class="kicker-n">03</span><span class="kicker-t">Métier</span></p>
-          <h2 class="trade-title" data-rv style="--d:60ms">Rembourrage</h2>
-          <p class="trade-text" data-rv style="--d:140ms">Le fauteuil de famille, la banquette du salon : on les démonte, on refait le garnissage, on les rhabille dans un tissu neuf. Ils repartent pour des années.</p>
+          <h2 class="panel-line" data-rv>Du neuf sur du vieux.</h2>
+          <p class="panel-text" data-rv style="--d:120ms">Le fauteuil de famille, la banquette du salon : on les démonte, on refait le garnissage, on les rhabille dans un tissu neuf. Ils repartent pour des années.</p>
         </div>
-        <div class="trade-body">
-          <div class="trade-col">
-            <ul class="specs"><li data-rv style="--d:80ms"><span class="sp-n">01</span><span class="sp-t">Le meuble examiné, le garnissage ausculté</span></li><li data-rv style="--d:150ms"><span class="sp-n">02</span><span class="sp-t">Tissu choisi ensemble</span></li><li data-rv style="--d:220ms"><span class="sp-n">03</span><span class="sp-t">Rembourrage et couture à l&#x27;atelier</span></li><li data-rv style="--d:290ms"><span class="sp-n">04</span><span class="sp-t">Meuble repris et rapporté</span></li></ul>
-            <p class="trade-cta" data-rv><a class="link-cta" href="https://wa.me/972586781896?text=Bonjour%20Ilan%2C%20j%27ai%20vu%20le%20site%20JLM%20Design.%20J%27aimerais%20un%20devis%20pour%20%3A%20un%20rembourrage" target="_blank" rel="noopener">Un devis pour un rembourrage<span class="arw" aria-hidden="true">&#8594;</span></a></p>
-          </div>
-          <div class="gal">
-            <div class="gal-grid"><figure class="tile tile--empty t1" data-rv style="--d:120ms"><span class="tile-i">01</span><span class="tile-cam"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10.5h5l2-3h10l2 3h5V25H4z"/><circle cx="16" cy="17.5" r="4.5"/></svg></span><span class="tile-l">Photo à venir</span></figure><figure class="tile tile--empty t2" data-rv style="--d:210ms"><span class="tile-i">02</span><span class="tile-cam"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10.5h5l2-3h10l2 3h5V25H4z"/><circle cx="16" cy="17.5" r="4.5"/></svg></span><span class="tile-l">Photo à venir</span></figure><figure class="tile tile--empty t3" data-rv style="--d:300ms"><span class="tile-i">03</span><span class="tile-cam"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10.5h5l2-3h10l2 3h5V25H4z"/><circle cx="16" cy="17.5" r="4.5"/></svg></span><span class="tile-l">Photo à venir</span></figure></div>
-            <p class="gal-note" data-rv>Les photos arrivent au fur et à mesure. Cet emplacement provisoire est prêt à les recevoir.</p>
-          </div>
+        <div class="cards-wrap" data-cards>
+          <div class="cards"><article class="card card--empty"><span class="card-n">01</span><span class="card-cam"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10.5h5l2-3h10l2 3h5V25H4z"/><circle cx="16" cy="17.5" r="4.5"/></svg></span><span class="card-l">Photo à venir</span></article><article class="card card--empty"><span class="card-n">02</span><span class="card-cam"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10.5h5l2-3h10l2 3h5V25H4z"/><circle cx="16" cy="17.5" r="4.5"/></svg></span><span class="card-l">Photo à venir</span></article><article class="card card--empty"><span class="card-n">03</span><span class="card-cam"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10.5h5l2-3h10l2 3h5V25H4z"/><circle cx="16" cy="17.5" r="4.5"/></svg></span><span class="card-l">Photo à venir</span></article><article class="card card--empty"><span class="card-n">04</span><span class="card-cam"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10.5h5l2-3h10l2 3h5V25H4z"/><circle cx="16" cy="17.5" r="4.5"/></svg></span><span class="card-l">Photo à venir</span></article></div>
+          <div class="dots" data-dots><button class="dot-b" type="button" aria-label="01" data-dot="0"></button><button class="dot-b" type="button" aria-label="02" data-dot="1"></button><button class="dot-b" type="button" aria-label="03" data-dot="2"></button><button class="dot-b" type="button" aria-label="04" data-dot="3"></button></div>
         </div>
-      </div></div>
+        <div class="panel-foot">
+          <ul class="specs"><li data-rv style="--d:80ms"><span class="sp-n">01</span><span class="sp-t">Le meuble examiné, le garnissage ausculté</span></li><li data-rv style="--d:150ms"><span class="sp-n">02</span><span class="sp-t">Tissu choisi ensemble</span></li><li data-rv style="--d:220ms"><span class="sp-n">03</span><span class="sp-t">Rembourrage et couture à l&#x27;atelier</span></li><li data-rv style="--d:290ms"><span class="sp-n">04</span><span class="sp-t">Meuble repris et rapporté</span></li></ul>
+          <p class="trade-cta" data-rv><a class="link-cta" href="https://wa.me/972586781896?text=Bonjour%20Ilan%2C%20j%27ai%20vu%20le%20site%20JLM%20Design.%20J%27aimerais%20un%20devis%20pour%20%3A%20un%20rembourrage" target="_blank" rel="noopener">Un devis pour un rembourrage<span class="arw" aria-hidden="true">&#8594;</span></a></p>
+        </div>
       </div>
+    </div></div>
     </section>
 
     <section class="band">

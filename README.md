@@ -13,6 +13,11 @@ pour casser le rythme. Le bleu de la marque (`#054080`) reste l'accent : filets,
 Aucune librairie : animations en CSS, `IntersectionObserver` dans `assets/site.js`, images
 compressées et `loading="lazy"` hors héros. Le site doit rester rapide sur un Galaxy S10+.
 
+Les trois métiers sont en onglets (`role="tab"`), un écran plein par métier : fond de couleur
+pleine page (bleu nuit pour les rideaux, ocre pour les meubles, bordeaux pour le rembourrage),
+mot géant en filigrane derrière les cartes, une accroche courte en gros, puis une rangée de
+cartes qui défile horizontalement avec ses points de pagination.
+
 ## Structure
 
 - `index.html` — version française (page d'entrée : elle détecte la langue du téléphone)

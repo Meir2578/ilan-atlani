@@ -84,62 +84,67 @@
 
     
     <section class="trades" id="metiers">
-      <div class="wrap">
-        <p class="kicker" data-rv><span class="kicker-t">The three trades</span></p>
-        <div class="tabs" role="tablist" aria-label="The three trades"><button class="tab" type="button" role="tab" id="tab-rideaux" aria-controls="panel-rideaux" aria-selected="true" tabindex="0" data-tab="rideaux"><span class="tab-n">01</span><span class="tab-t">Curtains</span></button><button class="tab" type="button" role="tab" id="tab-meubles" aria-controls="panel-meubles" aria-selected="false" tabindex="-1" data-tab="meubles"><span class="tab-n">02</span><span class="tab-t">Custom furniture</span></button><button class="tab" type="button" role="tab" id="tab-rembourrage" aria-controls="panel-rembourrage" aria-selected="false" tabindex="-1" data-tab="rembourrage"><span class="tab-n">03</span><span class="tab-t">Upholstery</span></button></div>
-        <div class="panels">
-      <div class="panel" id="panel-rideaux" role="tabpanel" aria-labelledby="tab-rideaux" data-panel="rideaux">
-        <div class="trade-head">
+      <div class="trades-top">
+        <div class="wrap">
+          <p class="kicker" data-rv><span class="kicker-t">The three trades</span></p>
+          <div class="tabs" role="tablist" aria-label="The three trades"><button class="tab" type="button" role="tab" id="tab-rideaux" aria-controls="panel-rideaux" aria-selected="true" tabindex="0" data-tab="rideaux"><span class="tab-n">01</span><span class="tab-t">Curtains</span></button><button class="tab" type="button" role="tab" id="tab-meubles" aria-controls="panel-meubles" aria-selected="false" tabindex="-1" data-tab="meubles"><span class="tab-n">02</span><span class="tab-t">Furniture</span></button><button class="tab" type="button" role="tab" id="tab-rembourrage" aria-controls="panel-rembourrage" aria-selected="false" tabindex="-1" data-tab="rembourrage"><span class="tab-n">03</span><span class="tab-t">Upholstery</span></button></div>
+        </div>
+      </div>
+      <div class="panels">
+    <div class="panel panel--rideaux" id="panel-rideaux" role="tabpanel" aria-labelledby="tab-rideaux" data-panel="rideaux">
+      <span class="panel-word" aria-hidden="true">Curtains</span>
+      <div class="wrap panel-in">
+        <div class="panel-head">
           <p class="kicker" data-rv><span class="kicker-n">01</span><span class="kicker-t">Trade</span></p>
-          <h2 class="trade-title" data-rv style="--d:60ms">Curtains</h2>
-          <p class="trade-text" data-rv style="--d:140ms">Your windows have their own light, their own awkward corners. We measure at your place, pick the fabric with you, sew it and hang it. The curtain falls straight and the room changes.</p>
+          <h2 class="panel-line" data-rv>The fabric falls straight.</h2>
+          <p class="panel-text" data-rv style="--d:120ms">Your windows have their own light, their own awkward corners. We measure at your place, pick the fabric with you, sew it and hang it. The curtain falls straight and the room changes.</p>
         </div>
-        <div class="trade-body">
-          <div class="trade-col">
-            <ul class="specs"><li data-rv style="--d:80ms"><span class="sp-n">01</span><span class="sp-t">Measured in your home</span></li><li data-rv style="--d:150ms"><span class="sp-n">02</span><span class="sp-t">Fabric and finishes chosen together</span></li><li data-rv style="--d:220ms"><span class="sp-n">03</span><span class="sp-t">Sewn in the workshop</span></li><li data-rv style="--d:290ms"><span class="sp-n">04</span><span class="sp-t">Hung and adjusted</span></li></ul>
-            <p class="trade-cta" data-rv><a class="link-cta" href="https://wa.me/972586781896?text=Hello%20Ilan%2C%20I%20saw%20the%20JLM%20Design%20website.%20I%27d%20like%20a%20quote%20for%3A%20curtains" target="_blank" rel="noopener">A quote for curtains<span class="arw" aria-hidden="true">&#8594;</span></a></p>
-          </div>
-          <div class="gal">
-            <div class="gal-grid"><figure class="tile tile--empty t1" data-rv style="--d:120ms"><span class="tile-i">01</span><span class="tile-cam"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10.5h5l2-3h10l2 3h5V25H4z"/><circle cx="16" cy="17.5" r="4.5"/></svg></span><span class="tile-l">Photo to come</span></figure><figure class="tile tile--empty t2" data-rv style="--d:210ms"><span class="tile-i">02</span><span class="tile-cam"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10.5h5l2-3h10l2 3h5V25H4z"/><circle cx="16" cy="17.5" r="4.5"/></svg></span><span class="tile-l">Photo to come</span></figure><figure class="tile tile--empty t3" data-rv style="--d:300ms"><span class="tile-i">03</span><span class="tile-cam"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10.5h5l2-3h10l2 3h5V25H4z"/><circle cx="16" cy="17.5" r="4.5"/></svg></span><span class="tile-l">Photo to come</span></figure></div>
-            <p class="gal-note" data-rv>Photos are added as they come. This placeholder is ready to hold them.</p>
-          </div>
+        <div class="cards-wrap" data-cards>
+          <div class="cards"><article class="card card--empty"><span class="card-n">01</span><span class="card-cam"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10.5h5l2-3h10l2 3h5V25H4z"/><circle cx="16" cy="17.5" r="4.5"/></svg></span><span class="card-l">Photo to come</span></article><article class="card card--empty"><span class="card-n">02</span><span class="card-cam"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10.5h5l2-3h10l2 3h5V25H4z"/><circle cx="16" cy="17.5" r="4.5"/></svg></span><span class="card-l">Photo to come</span></article><article class="card card--empty"><span class="card-n">03</span><span class="card-cam"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10.5h5l2-3h10l2 3h5V25H4z"/><circle cx="16" cy="17.5" r="4.5"/></svg></span><span class="card-l">Photo to come</span></article><article class="card card--empty"><span class="card-n">04</span><span class="card-cam"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10.5h5l2-3h10l2 3h5V25H4z"/><circle cx="16" cy="17.5" r="4.5"/></svg></span><span class="card-l">Photo to come</span></article></div>
+          <div class="dots" data-dots><button class="dot-b" type="button" aria-label="01" data-dot="0"></button><button class="dot-b" type="button" aria-label="02" data-dot="1"></button><button class="dot-b" type="button" aria-label="03" data-dot="2"></button><button class="dot-b" type="button" aria-label="04" data-dot="3"></button></div>
+        </div>
+        <div class="panel-foot">
+          <ul class="specs"><li data-rv style="--d:80ms"><span class="sp-n">01</span><span class="sp-t">Measured in your home</span></li><li data-rv style="--d:150ms"><span class="sp-n">02</span><span class="sp-t">Fabric and finishes chosen together</span></li><li data-rv style="--d:220ms"><span class="sp-n">03</span><span class="sp-t">Sewn in the workshop</span></li><li data-rv style="--d:290ms"><span class="sp-n">04</span><span class="sp-t">Hung and adjusted</span></li></ul>
+          <p class="trade-cta" data-rv><a class="link-cta" href="https://wa.me/972586781896?text=Hello%20Ilan%2C%20I%20saw%20the%20JLM%20Design%20website.%20I%27d%20like%20a%20quote%20for%3A%20curtains" target="_blank" rel="noopener">A quote for curtains<span class="arw" aria-hidden="true">&#8594;</span></a></p>
         </div>
       </div>
-      <div class="panel" id="panel-meubles" role="tabpanel" aria-labelledby="tab-meubles" data-panel="meubles" hidden>
-        <div class="trade-head">
+    </div>
+    <div class="panel panel--meubles" id="panel-meubles" role="tabpanel" aria-labelledby="tab-meubles" data-panel="meubles" hidden>
+      <span class="panel-word" aria-hidden="true">Custom furniture</span>
+      <div class="wrap panel-in">
+        <div class="panel-head">
           <p class="kicker" data-rv><span class="kicker-n">02</span><span class="kicker-t">Trade</span></p>
-          <h2 class="trade-title" data-rv style="--d:60ms">Custom furniture</h2>
-          <p class="trade-text" data-rv style="--d:140ms">A wall too long, a corner going to waste, an alcove that holds nothing: we draw the piece for that exact spot, down to your centimetres, in the finish you want.</p>
+          <h2 class="panel-line" data-rv>Built for that wall.</h2>
+          <p class="panel-text" data-rv style="--d:120ms">A wall too long, a corner going to waste, an alcove that holds nothing: we draw the piece for that exact spot, down to your centimetres, in the finish you want.</p>
         </div>
-        <div class="trade-body">
-          <div class="trade-col">
-            <ul class="specs"><li data-rv style="--d:80ms"><span class="sp-n">01</span><span class="sp-t">Measured on site</span></li><li data-rv style="--d:150ms"><span class="sp-n">02</span><span class="sp-t">Drawn for the room</span></li><li data-rv style="--d:220ms"><span class="sp-n">03</span><span class="sp-t">Built to measure</span></li><li data-rv style="--d:290ms"><span class="sp-n">04</span><span class="sp-t">Delivered and installed</span></li></ul>
-            <p class="trade-cta" data-rv><a class="link-cta" href="https://wa.me/972586781896?text=Hello%20Ilan%2C%20I%20saw%20the%20JLM%20Design%20website.%20I%27d%20like%20a%20quote%20for%3A%20custom%20furniture" target="_blank" rel="noopener">A quote for furniture<span class="arw" aria-hidden="true">&#8594;</span></a></p>
-          </div>
-          <div class="gal">
-            <div class="gal-grid"><figure class="tile tile--empty t1" data-rv style="--d:120ms"><span class="tile-i">01</span><span class="tile-cam"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10.5h5l2-3h10l2 3h5V25H4z"/><circle cx="16" cy="17.5" r="4.5"/></svg></span><span class="tile-l">Photo to come</span></figure><figure class="tile tile--empty t2" data-rv style="--d:210ms"><span class="tile-i">02</span><span class="tile-cam"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10.5h5l2-3h10l2 3h5V25H4z"/><circle cx="16" cy="17.5" r="4.5"/></svg></span><span class="tile-l">Photo to come</span></figure><figure class="tile tile--empty t3" data-rv style="--d:300ms"><span class="tile-i">03</span><span class="tile-cam"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10.5h5l2-3h10l2 3h5V25H4z"/><circle cx="16" cy="17.5" r="4.5"/></svg></span><span class="tile-l">Photo to come</span></figure></div>
-            <p class="gal-note" data-rv>Photos are added as they come. This placeholder is ready to hold them.</p>
-          </div>
+        <div class="cards-wrap" data-cards>
+          <div class="cards"><article class="card card--empty"><span class="card-n">01</span><span class="card-cam"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10.5h5l2-3h10l2 3h5V25H4z"/><circle cx="16" cy="17.5" r="4.5"/></svg></span><span class="card-l">Photo to come</span></article><article class="card card--empty"><span class="card-n">02</span><span class="card-cam"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10.5h5l2-3h10l2 3h5V25H4z"/><circle cx="16" cy="17.5" r="4.5"/></svg></span><span class="card-l">Photo to come</span></article><article class="card card--empty"><span class="card-n">03</span><span class="card-cam"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10.5h5l2-3h10l2 3h5V25H4z"/><circle cx="16" cy="17.5" r="4.5"/></svg></span><span class="card-l">Photo to come</span></article><article class="card card--empty"><span class="card-n">04</span><span class="card-cam"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10.5h5l2-3h10l2 3h5V25H4z"/><circle cx="16" cy="17.5" r="4.5"/></svg></span><span class="card-l">Photo to come</span></article></div>
+          <div class="dots" data-dots><button class="dot-b" type="button" aria-label="01" data-dot="0"></button><button class="dot-b" type="button" aria-label="02" data-dot="1"></button><button class="dot-b" type="button" aria-label="03" data-dot="2"></button><button class="dot-b" type="button" aria-label="04" data-dot="3"></button></div>
+        </div>
+        <div class="panel-foot">
+          <ul class="specs"><li data-rv style="--d:80ms"><span class="sp-n">01</span><span class="sp-t">Measured on site</span></li><li data-rv style="--d:150ms"><span class="sp-n">02</span><span class="sp-t">Drawn for the room</span></li><li data-rv style="--d:220ms"><span class="sp-n">03</span><span class="sp-t">Built to measure</span></li><li data-rv style="--d:290ms"><span class="sp-n">04</span><span class="sp-t">Delivered and installed</span></li></ul>
+          <p class="trade-cta" data-rv><a class="link-cta" href="https://wa.me/972586781896?text=Hello%20Ilan%2C%20I%20saw%20the%20JLM%20Design%20website.%20I%27d%20like%20a%20quote%20for%3A%20custom%20furniture" target="_blank" rel="noopener">A quote for furniture<span class="arw" aria-hidden="true">&#8594;</span></a></p>
         </div>
       </div>
-      <div class="panel" id="panel-rembourrage" role="tabpanel" aria-labelledby="tab-rembourrage" data-panel="rembourrage" hidden>
-        <div class="trade-head">
+    </div>
+    <div class="panel panel--rembourrage" id="panel-rembourrage" role="tabpanel" aria-labelledby="tab-rembourrage" data-panel="rembourrage" hidden>
+      <span class="panel-word" aria-hidden="true">Upholstery</span>
+      <div class="wrap panel-in">
+        <div class="panel-head">
           <p class="kicker" data-rv><span class="kicker-n">03</span><span class="kicker-t">Trade</span></p>
-          <h2 class="trade-title" data-rv style="--d:60ms">Upholstery</h2>
-          <p class="trade-text" data-rv style="--d:140ms">The chair that came from your grandparents, the bench that has gone soft: we strip it down, rebuild the padding, cover it in new fabric. It goes back into the room for years.</p>
+          <h2 class="panel-line" data-rv>New cloth, old frame.</h2>
+          <p class="panel-text" data-rv style="--d:120ms">The chair that came from your grandparents, the bench that has gone soft: we strip it down, rebuild the padding, cover it in new fabric. It goes back into the room for years.</p>
         </div>
-        <div class="trade-body">
-          <div class="trade-col">
-            <ul class="specs"><li data-rv style="--d:80ms"><span class="sp-n">01</span><span class="sp-t">Piece checked, padding opened up</span></li><li data-rv style="--d:150ms"><span class="sp-n">02</span><span class="sp-t">Fabric chosen together</span></li><li data-rv style="--d:220ms"><span class="sp-n">03</span><span class="sp-t">Upholstered and sewn in the workshop</span></li><li data-rv style="--d:290ms"><span class="sp-n">04</span><span class="sp-t">Brought back and put in place</span></li></ul>
-            <p class="trade-cta" data-rv><a class="link-cta" href="https://wa.me/972586781896?text=Hello%20Ilan%2C%20I%20saw%20the%20JLM%20Design%20website.%20I%27d%20like%20a%20quote%20for%3A%20upholstery" target="_blank" rel="noopener">A quote for upholstery<span class="arw" aria-hidden="true">&#8594;</span></a></p>
-          </div>
-          <div class="gal">
-            <div class="gal-grid"><figure class="tile tile--empty t1" data-rv style="--d:120ms"><span class="tile-i">01</span><span class="tile-cam"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10.5h5l2-3h10l2 3h5V25H4z"/><circle cx="16" cy="17.5" r="4.5"/></svg></span><span class="tile-l">Photo to come</span></figure><figure class="tile tile--empty t2" data-rv style="--d:210ms"><span class="tile-i">02</span><span class="tile-cam"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10.5h5l2-3h10l2 3h5V25H4z"/><circle cx="16" cy="17.5" r="4.5"/></svg></span><span class="tile-l">Photo to come</span></figure><figure class="tile tile--empty t3" data-rv style="--d:300ms"><span class="tile-i">03</span><span class="tile-cam"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10.5h5l2-3h10l2 3h5V25H4z"/><circle cx="16" cy="17.5" r="4.5"/></svg></span><span class="tile-l">Photo to come</span></figure></div>
-            <p class="gal-note" data-rv>Photos are added as they come. This placeholder is ready to hold them.</p>
-          </div>
+        <div class="cards-wrap" data-cards>
+          <div class="cards"><article class="card card--empty"><span class="card-n">01</span><span class="card-cam"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10.5h5l2-3h10l2 3h5V25H4z"/><circle cx="16" cy="17.5" r="4.5"/></svg></span><span class="card-l">Photo to come</span></article><article class="card card--empty"><span class="card-n">02</span><span class="card-cam"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10.5h5l2-3h10l2 3h5V25H4z"/><circle cx="16" cy="17.5" r="4.5"/></svg></span><span class="card-l">Photo to come</span></article><article class="card card--empty"><span class="card-n">03</span><span class="card-cam"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10.5h5l2-3h10l2 3h5V25H4z"/><circle cx="16" cy="17.5" r="4.5"/></svg></span><span class="card-l">Photo to come</span></article><article class="card card--empty"><span class="card-n">04</span><span class="card-cam"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10.5h5l2-3h10l2 3h5V25H4z"/><circle cx="16" cy="17.5" r="4.5"/></svg></span><span class="card-l">Photo to come</span></article></div>
+          <div class="dots" data-dots><button class="dot-b" type="button" aria-label="01" data-dot="0"></button><button class="dot-b" type="button" aria-label="02" data-dot="1"></button><button class="dot-b" type="button" aria-label="03" data-dot="2"></button><button class="dot-b" type="button" aria-label="04" data-dot="3"></button></div>
         </div>
-      </div></div>
+        <div class="panel-foot">
+          <ul class="specs"><li data-rv style="--d:80ms"><span class="sp-n">01</span><span class="sp-t">Piece checked, padding opened up</span></li><li data-rv style="--d:150ms"><span class="sp-n">02</span><span class="sp-t">Fabric chosen together</span></li><li data-rv style="--d:220ms"><span class="sp-n">03</span><span class="sp-t">Upholstered and sewn in the workshop</span></li><li data-rv style="--d:290ms"><span class="sp-n">04</span><span class="sp-t">Brought back and put in place</span></li></ul>
+          <p class="trade-cta" data-rv><a class="link-cta" href="https://wa.me/972586781896?text=Hello%20Ilan%2C%20I%20saw%20the%20JLM%20Design%20website.%20I%27d%20like%20a%20quote%20for%3A%20upholstery" target="_blank" rel="noopener">A quote for upholstery<span class="arw" aria-hidden="true">&#8594;</span></a></p>
+        </div>
       </div>
+    </div></div>
     </section>
 
     <section class="band">

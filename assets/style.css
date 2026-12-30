@@ -326,24 +326,25 @@ html[lang="he"] .trade-title{letter-spacing:-.012em;line-height:1.1}
 }
 .link-cta:hover{gap:1.1rem;color:var(--accent)}
 
-/* ---------- les trois métiers en onglets ---------- */
-.trades{padding-block:clamp(3.4rem,8vw,6.5rem) clamp(3.2rem,7vw,5.5rem);border-block-start:1px solid var(--line-2)}
+/* ---------- les trois métiers : onglets et écrans pleine hauteur ---------- */
+.trades{position:relative;border-block-start:1px solid var(--line-2);background:var(--ink)}
+.trades-top{padding-block-start:clamp(2.6rem,5.5vw,4.4rem);background:var(--ink)}
 .tabs{
   display:flex;gap:clamp(.2rem,.9vw,.6rem);border-block-end:1px solid var(--line);
   overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch;
 }
 .tabs::-webkit-scrollbar{display:none}
 .tab{
-  position:relative;flex:1 0 auto;appearance:none;background:none;border:0;cursor:pointer;
-  display:flex;flex-direction:column;align-items:flex-start;gap:.55rem;text-align:start;
-  padding:clamp(.85rem,1.9vw,1.2rem) clamp(.7rem,1.5vw,1.15rem) clamp(1rem,2.1vw,1.4rem);
-  color:var(--fg-faint);font-family:var(--display);font-weight:700;
+  position:relative;flex:1 1 0;min-width:0;appearance:none;background:none;border:0;cursor:pointer;
+  display:flex;flex-direction:column;align-items:flex-start;gap:.5rem;text-align:start;
+  padding:clamp(.85rem,1.9vw,1.2rem) clamp(.5rem,1.5vw,1.15rem) clamp(1rem,2.1vw,1.35rem);
+  color:var(--fg-faint);font-family:var(--display);font-weight:700;white-space:nowrap;
   font-size:clamp(.9rem,1.65vw,1.3rem);line-height:1.14;letter-spacing:-.015em;
   transition:color .4s;
 }
 .tab::after{
   content:"";position:absolute;inset-block-end:-1px;inset-inline:0;height:2px;
-  background:var(--accent);transform:scaleX(0);transform-origin:left;transition:transform .55s var(--ease);
+  background:currentColor;transform:scaleX(0);transform-origin:left;transition:transform .55s var(--ease);
 }
 [dir="rtl"] .tab::after{transform-origin:right}
 .tab-n{font-size:.58rem;letter-spacing:.24em;font-weight:600;color:var(--accent);font-variant-numeric:tabular-nums}
@@ -351,10 +352,94 @@ html[lang="he"] .trade-title{letter-spacing:-.012em;line-height:1.1}
 .tab[aria-selected="true"]{color:var(--fg)}
 .tab[aria-selected="true"]::after{transform:scaleX(1)}
 html[lang="he"] .tab{letter-spacing:-.006em}
-.panels{margin-block-start:clamp(1.9rem,4.2vw,3.2rem)}
+
+.panel{
+  position:relative;overflow:hidden;isolation:isolate;
+  min-height:100svh;display:flex;align-items:center;
+  padding-block:clamp(2.6rem,6vw,4.5rem);
+  --fg:var(--tone-ink);--fg-dim:rgba(255,255,255,.74);--fg-faint:rgba(255,255,255,.52);
+  --line:rgba(255,255,255,.24);--line-2:rgba(255,255,255,.14);--accent:rgba(255,255,255,.92);
+  background:
+    radial-gradient(130% 110% at 15% 0%,var(--tone-2),var(--tone) 58%),
+    var(--tone);
+  color:var(--tone-ink);
+}
+.panel--rideaux{--tone:#061a33;--tone-2:#0b3164;--tone-ink:#eef4fd}
+.panel--meubles{--tone:#66361a;--tone-2:#8a4a20;--tone-ink:#fdf2e6}
+.panel--rembourrage{--tone:#37101e;--tone-2:#511a2c;--tone-ink:#fbeef2}
 .panel[hidden]{display:none}
 .panel{animation:panelIn .75s var(--ease) both}
 @keyframes panelIn{from{opacity:0;transform:translate3d(0,14px,0)}to{opacity:1;transform:none}}
+
+.panel-word{
+  position:absolute;inset-block-start:44%;left:50%;z-index:0;
+  transform:translate(-50%,-50%);
+  font-family:var(--display);font-weight:800;text-transform:uppercase;
+  font-size:clamp(3.6rem,19vw,16rem);line-height:.78;letter-spacing:-.055em;
+  white-space:nowrap;color:rgba(255,255,255,.12);pointer-events:none;user-select:none;
+}
+[dir="rtl"] .panel-word{letter-spacing:0;line-height:1}
+html[lang="he"] .panel-word{letter-spacing:0}
+
+.panel-in{position:relative;z-index:2;width:100%}
+.panel-head{max-width:62rem}
+.panel-line{
+  font-family:var(--display);font-weight:800;text-transform:uppercase;
+  font-size:clamp(2rem,6.2vw,5.2rem);line-height:.94;letter-spacing:-.038em;margin:0;
+}
+html[lang="he"] .panel-line{letter-spacing:-.012em;line-height:1.06;text-transform:none}
+.panel-text{max-width:38ch;margin:clamp(1rem,2vw,1.4rem) 0 0;color:var(--fg-dim);font-size:clamp(1rem,1.2vw,1.1rem);line-height:1.7}
+
+.cards-wrap{position:relative;z-index:2;margin-block-start:clamp(1.5rem,3vw,2.4rem)}
+.cards{
+  display:flex;gap:clamp(.7rem,1.5vw,1.15rem);
+  overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;-webkit-overflow-scrolling:touch;
+  padding-block-end:.3rem;
+}
+.cards::-webkit-scrollbar{display:none}
+.card{
+  flex:0 0 clamp(240px,30vw,400px);scroll-snap-align:start;margin:0;
+  aspect-ratio:3/4;position:relative;overflow:hidden;
+  border:1px solid rgba(255,255,255,.26);background:rgba(0,0,0,.22);
+  display:flex;flex-direction:column;align-items:center;justify-content:center;gap:.6rem;
+  color:rgba(255,255,255,.66);
+}
+.card img{width:100%;height:100%;object-fit:cover}
+.card-cap{
+  position:absolute;inset-block-end:0;inset-inline:0;margin:0;padding:.7rem .8rem;
+  font-size:.74rem;color:#fff;background:linear-gradient(0deg,rgba(5,7,11,.82),transparent);
+}
+.card-n{position:absolute;inset-block-start:.7rem;inset-inline-start:.8rem;font-family:var(--display);font-size:.58rem;letter-spacing:.2em;opacity:.55}
+.card-cam svg{width:22px;height:22px;opacity:.7}
+.card-l{font-size:.6rem;letter-spacing:.24em;text-transform:uppercase;text-align:center;padding-inline:.8rem}
+
+.dots{display:flex;gap:.45rem;margin-block-start:.9rem}
+.dot-b{
+  width:7px;height:7px;padding:0;border:0;border-radius:50%;cursor:pointer;
+  background:rgba(255,255,255,.3);transition:background .3s,transform .3s;
+}
+.dot-b:hover{background:rgba(255,255,255,.55)}
+.dot-b.is-on{background:#fff;transform:scale(1.3)}
+
+.panel-foot{
+  position:relative;z-index:2;display:grid;grid-template-columns:minmax(0,1fr) auto;
+  gap:clamp(1.2rem,4vw,3rem);align-items:end;margin-block-start:clamp(1.8rem,4vw,3rem);
+}
+.panel-foot .specs{max-width:34rem}
+.panel-foot .trade-cta{margin:0;justify-self:end}
+
+@media (max-width:560px){
+  .tab{font-size:.84rem;padding-inline:.4rem}
+  .tab-n{font-size:.5rem;letter-spacing:.16em}
+}
+
+@media (max-width:980px){
+  .panel{min-height:auto;padding-block:clamp(2rem,7vw,3rem) clamp(2.4rem,8vw,3.4rem)}
+  .panel-word{font-size:clamp(3rem,20vw,7rem);inset-block-start:34%}
+  .card{flex-basis:min(72vw,300px)}
+  .panel-foot{grid-template-columns:minmax(0,1fr);gap:1.4rem}
+  .panel-foot .trade-cta{justify-self:start}
+}
 
 /* ---------- bandeau manifeste ---------- */
 .band{
