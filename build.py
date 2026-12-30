@@ -393,10 +393,11 @@ def trades_tabs(t):
     return """
     <section class="trades" id="metiers">
       <div class="wrap">
+        %s
         <div class="tabs" role="tablist" aria-label="%s">%s</div>
         <div class="panels">%s</div>
       </div>
-    </section>""" % (html.escape(t["index_label"]), "".join(tabs), "".join(panels))
+    </section>""" % (kicker("", t["index_label"]), html.escape(t["index_label"]), "".join(tabs), "".join(panels))
 
 
 def page(t):
@@ -404,15 +405,6 @@ def page(t):
     nav = "".join('<li><a href="#%s">%s</a></li>' % (T[k]["dir"] if k in T else k, html.escape(label))
                   for k, label in t["nav"])
 
-    idx = "".join(
-        '<li data-rv style="--d:%dms"><a href="#metiers" data-goto="%s">'
-        '<span class="idx-n">%02d</span>'
-        '<span class="idx-t">%s</span>'
-        '<span class="idx-d">%s</span>'
-        '<span class="idx-a" aria-hidden="true">&#8594;</span></a></li>'
-        % (80 + i * 80, T[k]["dir"], i + 1,
-           html.escape(T[k][t["code"]]["title"]), html.escape(T[k][t["code"]]["text"]))
-        for i, k in enumerate(TRADE_ORDER))
 
     steps = "".join(
         '<li class="step" data-rv style="--d:%dms"><span class="step-n">%s</span>'
@@ -529,14 +521,6 @@ def page(t):
 
     <div class="ticker" aria-hidden="true"><div class="ticker-track">%(ticker)s</div></div>
 
-    <section class="intro" id="domain">
-      <div class="wrap">
-        %(intro_kicker)s
-        <ol class="idx">%(idx)s
-        </ol>
-      </div>
-    </section>
-
     %(trades)s
 
     <section class="band">
@@ -630,7 +614,6 @@ def page(t):
         "area_label": html.escape(t["area_label"]), "hero_area": html.escape(t["hero_area"]),
         "utility_note": html.escape(t["utility_note"]), "hero_alt": html.escape(t["hero_alt"]),
         "first": "metiers", "ticker": ticker,
-        "intro_kicker": kicker("", t["index_label"]), "idx": idx,
         "trades": trades,
         "reassurance": html.escape(t["reassurance"]), "tagline": html.escape(t["tagline"]),
         "process_kicker": kicker("04", t["process_kicker"]), "process_h2": html.escape(t["process_h2"]),

@@ -97,8 +97,20 @@
 
     var hash = (location.hash || "").replace("#", "");
     if (hash) {
+      var target = hash.indexOf("metiers-") === 0 ? hash.slice(8) : hash;
       for (var h = 0; h < panels.length; h++) {
-        if (panels[h].getAttribute("data-panel") === hash) { activate(hash, false); }
+        if (panels[h].getAttribute("data-panel") === target) {
+          activate(target, false);
+          if (hash.indexOf("metiers-") === 0) {
+            var sec = document.getElementById("metiers");
+            if (sec) {
+              var prev = root.style.scrollBehavior;
+              root.style.scrollBehavior = "auto";
+              sec.scrollIntoView();
+              root.style.scrollBehavior = prev;
+            }
+          }
+        }
       }
     }
   }
