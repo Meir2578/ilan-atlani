@@ -1,6 +1,6 @@
 # JLM Design — site trilingue (FR / HE / EN)
 
-Site de l'activité d'Ilan Atlani : rideaux sur mesure, meubles sur mesure et revêtements muraux intérieurs.
+Site de l'activité d'Ilan Atlani : rideaux sur mesure, meubles sur mesure et rembourrage (ריפוד).
 Basé à Jérusalem, déplacements dans tout Israël. Contact WhatsApp : 058 678 1896.
 
 ## Langage visuel
@@ -33,7 +33,7 @@ Trois dossiers, un par domaine :
 
 - `content/projects/rideaux/` — rideaux
 - `content/projects/meubles/` — meubles sur mesure
-- `content/projects/murs/` — revêtements muraux intérieurs
+- `content/projects/rembourrage/` — rembourrage (ריפוד)
 
 Pour chaque projet, deux fichiers portant le **même nom** :
 

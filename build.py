@@ -15,18 +15,18 @@ PHONE_DISPLAY = "058 678 1896"
 PLACEHOLDERS_PER_GALLERY = 3
 
 # domaines : dossier de contenu -> identifiant d'ancre
-TRADE_ORDER = ["rideaux", "meubles", "murs"]
+TRADE_ORDER = ["rideaux", "meubles", "rembourrage"]
 
 T = {
     "rideaux": {
         "dir": "rideaux", "icon": "curtain",
         "fr": {"title": "Rideaux",
-               "text": "Des rideaux faits à la mesure de vos fenêtres : le tissu choisi avec vous, un tombé franc, une pose nette.",
-               "items": ["Prise de mesures à domicile", "Choix du tissu et des finitions", "Confection sur mesure", "Pose et réglages"],
+               "text": "Vos fenêtres ont leur lumière, leurs angles, leurs problèmes. On prend les mesures chez vous, on choisit le tissu ensemble, on coud et on pose. Le rideau tombe droit, la pièce change.",
+               "items": ["Mesures prises chez vous", "Tissu et finitions choisis ensemble", "Confection à l'atelier", "Pose et derniers réglages"],
                "gallery": "Réalisations — rideaux", "cta": "Un devis pour des rideaux", "wa": "des rideaux"},
         "en": {"title": "Curtains",
-               "text": "Curtains made to your windows: the fabric chosen with you, a clean fall, a neat fit.",
-               "items": ["Measured at your home", "Fabric and finish chosen together", "Made to measure", "Fitted and adjusted"],
+               "text": "Your windows have their own light, their own awkward corners. We measure at your place, pick the fabric with you, sew it and hang it. The curtain falls straight and the room changes.",
+               "items": ["Measured in your home", "Fabric and finishes chosen together", "Sewn in the workshop", "Hung and adjusted"],
                "gallery": "Projects — curtains", "cta": "A quote for curtains", "wa": "curtains"},
         "he": {"title": "וילונות",
                "text": "וילונות תפורים למידות של החלונות שלכם: בד שנבחר יחד, נפילה מדויקת, התקנה נקייה.",
@@ -36,32 +36,32 @@ T = {
     "meubles": {
         "dir": "meubles", "icon": "furniture",
         "fr": {"title": "Meubles sur mesure",
-               "text": "Du meuble qui s'adapte à la pièce, pas l'inverse. Dessiné à vos dimensions, pour un mur, un angle ou un renfoncement.",
-               "items": ["Plan et dimensions relevés sur place", "Fabrication aux mesures de la pièce", "Finitions choisies ensemble", "Livraison et installation"],
+               "text": "Un mur trop long, un angle perdu, un renfoncement qui ne sert à rien : on dessine le meuble pour cet endroit précis, à vos centimètres, dans la finition que vous voulez.",
+               "items": ["Dimensions relevées sur place", "Plan dessiné pour la pièce", "Fabrication aux mesures", "Livraison et installation"],
                "gallery": "Réalisations — meubles", "cta": "Un devis pour un meuble", "wa": "un meuble sur mesure"},
         "en": {"title": "Custom furniture",
-               "text": "Furniture built to the room, not the other way round. Designed to your dimensions, for a wall, a corner or an alcove.",
-               "items": ["Planned and measured on site", "Built to the room's dimensions", "Finishes chosen together", "Delivered and installed"],
+               "text": "A wall too long, a corner going to waste, an alcove that holds nothing: we draw the piece for that exact spot, down to your centimetres, in the finish you want.",
+               "items": ["Measured on site", "Drawn for the room", "Built to measure", "Delivered and installed"],
                "gallery": "Projects — furniture", "cta": "A quote for furniture", "wa": "custom furniture"},
         "he": {"title": "ריהוט בהתאמה אישית",
                "text": "רהיט שמתאים לחדר, ולא ההפך. מתוכנן למידות שלכם, לקיר, לפינה או לגומחה.",
                "items": ["תכנון ומידות במקום", "ייצור לפי מידות החלל", "גימורים שנבחרים יחד", "אספקה והתקנה"],
                "gallery": "עבודות — ריהוט", "cta": "הצעת מחיר לריהוט", "wa": "רהיט בהתאמה אישית"},
     },
-    "murs": {
-        "dir": "murs", "icon": "wall",
-        "fr": {"title": "Revêtements muraux intérieurs",
-               "text": "L'habillage des murs intérieurs : la matière, la couleur et la pose, du premier échantillon au dernier raccord.",
-               "items": ["Choix de la matière et des teintes", "Préparation du mur", "Pose soignée", "Raccords nets"],
-               "gallery": "Réalisations — revêtements muraux", "cta": "Un devis pour un revêtement mural", "wa": "un revêtement mural"},
-        "en": {"title": "Interior wall coverings",
-               "text": "Interior walls, covered: the material, the shade and the fitting, from the first sample to the last seam.",
-               "items": ["Material and shades chosen together", "Wall prepared", "Careful fitting", "Clean seams"],
-               "gallery": "Projects — wall coverings", "cta": "A quote for wall coverings", "wa": "wall coverings"},
-        "he": {"title": "חיפויי קיר פנימיים",
-               "text": "חיפוי קירות פנימי: החומר, הגוון וההתקנה, מהדוגמה הראשונה ועד החיבור האחרון.",
-               "items": ["בחירת חומר וגוונים", "הכנת הקיר", "התקנה מדויקת", "חיבורים נקיים"],
-               "gallery": "עבודות — חיפויי קיר", "cta": "הצעת מחיר לחיפוי קיר", "wa": "חיפוי קיר"},
+    "rembourrage": {
+        "dir": "rembourrage", "icon": "upholstery",
+        "fr": {"title": "Rembourrage",
+               "text": "Le fauteuil de famille, la banquette du salon : on les démonte, on refait le garnissage, on les rhabille dans un tissu neuf. Ils repartent pour des années.",
+               "items": ["Le meuble examiné, le garnissage ausculté", "Tissu choisi ensemble", "Rembourrage et couture à l'atelier", "Meuble repris et rapporté"],
+               "gallery": "Réalisations — rembourrage", "cta": "Un devis pour un rembourrage", "wa": "un rembourrage"},
+        "en": {"title": "Upholstery",
+               "text": "The chair that came from your grandparents, the bench that has gone soft: we strip it down, rebuild the padding, cover it in new fabric. It goes back into the room for years.",
+               "items": ["Piece checked, padding opened up", "Fabric chosen together", "Upholstered and sewn in the workshop", "Brought back and put in place"],
+               "gallery": "Projects — upholstery", "cta": "A quote for upholstery", "wa": "upholstery"},
+        "he": {"title": "ריפוד",
+               "text": "כיסא שעבר הרבה, ספסל שהתרכך: מפרקים את הרהיט, מחדשים את הריפוד ומלבישים אותו בבד חדש.",
+               "items": ["בדיקת הרהיט והריפוד", "בחירת בד יחד", "ריפוד ותפירה בבית המלאכה", "החזרת הרהיט"],
+               "gallery": "עבודות — ריפוד", "cta": "הצעת מחיר לריפוד", "wa": "ריפוד"},
     },
 }
 
@@ -69,21 +69,21 @@ L = {}
 
 L["fr"] = {
     "code": "fr", "dir": "ltr", "file": "index.html", "label": "FR",
-    "title": "JLM Design — Rideaux, meubles sur mesure et revêtements muraux",
-    "desc": "JLM Design : rideaux sur mesure, meubles sur mesure et revêtements muraux intérieurs. Basé à Jérusalem, déplacements dans tout Israël. WhatsApp : 058 678 1896.",
+    "title": "JLM Design — Rideaux, meubles sur mesure et rembourrage",
+    "desc": "JLM Design : rideaux sur mesure, meubles dessinés pour votre pièce, rembourrage de meubles anciens. Jérusalem et tout Israël. WhatsApp : 058 678 1896.",
     "brand": "JLM Design",
-    "brand_sub": "Rideaux · Meubles · Revêtements",
+    "brand_sub": "Rideaux · Meubles · Rembourrage",
     "nav_aria": "Navigation principale",
     "skip": "Aller au contenu",
-    "nav": [("rideaux", "Rideaux"), ("meubles", "Meubles"), ("murs", "Revêtements"), ("process", "Déroulé"), ("contact", "Contact")],
+    "nav": [("metiers", "Métiers"), ("process", "Déroulé"), ("contact", "Contact")],
     "cta_short": "WhatsApp",
     "cta": "Écrire sur WhatsApp",
     "wa_text": "Bonjour Ilan, j'ai vu le site JLM Design. J'aimerais un devis pour : ",
     "hero_eyebrow": "JLM Design · Jérusalem",
-    "hero_h1": "Rideaux, meubles sur mesure et revêtements muraux",
-    "hero_lead": "Rideaux, meubles sur mesure et revêtements muraux : trois domaines, un seul artisan. On prend les mesures chez vous, on choisit les matières ensemble, et on pose.",
+    "hero_h1": "Rideaux, meubles sur mesure et rembourrage",
+    "hero_lead": "Rideaux, meubles sur mesure, rembourrage : trois métiers, un seul artisan. On vient chez vous, on mesure, on choisit le tissu ensemble, et on pose. Du premier croquis au dernier clou.",
     "slogan": "Toute cette beauté peut être chez vous.",
-    "reassurance": "Finitions soignées · Travail israélien",
+    "reassurance": "Finitions à la main · Travail israélien",
     "tagline": "Un seul appel et c'est fait.",
     "signature": "Tailor made furniture & curtains",
     "hero_alt": "Salon lumineux : grands rideaux voiliers blancs, canapé beige et parquet à chevrons",
@@ -92,32 +92,32 @@ L["fr"] = {
     "hero_second": "Voir les réalisations",
     "hero_area": "Jérusalem, et déplacements dans tout Israël",
     "utility_note": "Devis après visite, sans engagement",
-    "gallery_empty_line": "Emplacement prêt pour une photo de réalisation",
+    "gallery_empty_line": "Emplacement provisoire pour une photo de réalisation",
     "area_label": "Zone d'intervention",
-    "index_label": "Les trois domaines",
-    "section_kicker": "Domaine",
+    "index_label": "Les trois métiers",
+    "section_kicker": "Métier",
     "gallery_kicker": "Galerie",
     "photo_pending": "Photo à venir",
-    "gallery_note": "Les photos des projets arrivent au fur et à mesure. Cet emplacement est prêt à les recevoir.",
+    "gallery_note": "Les photos arrivent au fur et à mesure. Cet emplacement provisoire est prêt à les recevoir.",
     "process_kicker": "Déroulé",
     "process_h2": "Comment ça se passe",
-    "process_lead": "Quatre étapes, sans surprise.",
+    "process_lead": "Quatre étapes, du message à la pose.",
     "steps": [
-        {"n": "1", "title": "Vous écrivez sur WhatsApp", "text": "Une photo de la pièce, les dimensions approximatives si vous les avez, et ce que vous aimeriez."},
-        {"n": "2", "title": "Visite et prise de mesures", "text": "On passe voir sur place et on relève tout ce qu'il faut."},
-        {"n": "3", "title": "Matières et devis", "text": "Vous choisissez les tissus, les matières et les finitions, avec un devis clair."},
-        {"n": "4", "title": "Fabrication et pose", "text": "On fabrique, on livre et on pose."},
+        {"n": "1", "title": "Vous écrivez sur WhatsApp", "text": "Une photo de la pièce, les dimensions si vous les avez, et ce que vous avez en tête. Ça suffit pour commencer."},
+        {"n": "2", "title": "Je viens voir", "text": "Visite chez vous, mesures relevées au centimètre, tissus et matières regardés ensemble."},
+        {"n": "3", "title": "Un devis clair", "text": "Le prix, ce qu'il comprend, le délai. Vous décidez tranquillement."},
+        {"n": "4", "title": "Fabrication et pose", "text": "Atelier, livraison, installation. On repart quand c'est droit."},
     ],
     "contact_kicker": "Contact",
-    "contact_h2": "Parlons de votre projet",
-    "contact_lead": "Le plus simple, c'est WhatsApp : vous envoyez une photo et deux lignes, et vous avez une réponse.",
+    "contact_h2": "Dites-moi ce que vous avez en tête",
+    "contact_lead": "Le plus simple, c'est WhatsApp : une photo, deux lignes, et je réponds.",
     "contact_name": "Ilan Atlani",
     "contact_phone_label": "Téléphone et WhatsApp",
     "pending_title": "À compléter",
     "pending_lead": "Ces informations ne sont pas encore sur le site. Elles s'ajoutent en une ligne dès qu'elles sont confirmées.",
     "pending": ["Horaires d'ouverture", "Adresse exacte, si elle doit figurer"],
     "pending_tag": "à confirmer",
-    "footer_note": "Site en cours de finalisation : horaires, adresse exacte et photos de réalisations à venir.",
+    "footer_note": "Site en cours de finition : horaires, adresse exacte et photos de réalisations à venir.",
     "footer_rights": "Tous droits réservés.",
     "lang_aria": "Langue",
     "call": "Appeler",
@@ -125,21 +125,21 @@ L["fr"] = {
 
 L["en"] = {
     "code": "en", "dir": "ltr", "file": "en.html", "label": "EN",
-    "title": "JLM Design — Curtains, custom furniture and wall coverings",
-    "desc": "JLM Design: made-to-measure curtains, custom furniture and interior wall coverings. Based in Jerusalem, working throughout Israel. WhatsApp: 058 678 1896.",
+    "title": "JLM Design — Curtains, custom furniture and upholstery",
+    "desc": "JLM Design: made-to-measure curtains, furniture drawn for your room, and upholstery for old pieces. Jerusalem and all of Israel. WhatsApp: 058 678 1896.",
     "brand": "JLM Design",
-    "brand_sub": "Curtains · Furniture · Wall coverings",
+    "brand_sub": "Curtains · Furniture · Upholstery",
     "nav_aria": "Main navigation",
     "skip": "Skip to content",
-    "nav": [("rideaux", "Curtains"), ("meubles", "Furniture"), ("murs", "Wall coverings"), ("process", "Process"), ("contact", "Contact")],
+    "nav": [("metiers", "Trades"), ("process", "Process"), ("contact", "Contact")],
     "cta_short": "WhatsApp",
     "cta": "Message on WhatsApp",
     "wa_text": "Hello Ilan, I saw the JLM Design website. I'd like a quote for: ",
     "hero_eyebrow": "JLM Design · Jerusalem",
-    "hero_h1": "Curtains, custom furniture and wall coverings",
-    "hero_lead": "Curtains, custom furniture and wall coverings: three trades, one craftsman. We measure at your home, choose the materials together, and fit them.",
+    "hero_h1": "Curtains, custom furniture and upholstery",
+    "hero_lead": "Curtains, custom furniture, upholstery: three trades, one craftsman. We come to you, measure, choose the fabric together, and fit it. From first sketch to last nail.",
     "slogan": "All this beauty can be yours.",
-    "reassurance": "Refined finishing · Israeli workmanship",
+    "reassurance": "Hand-finished · Israeli workmanship",
     "tagline": "One call and it's done.",
     "signature": "Tailor made furniture & curtains",
     "hero_alt": "Bright living room: floor-to-ceiling white sheer curtains, beige sofa and chevron parquet",
@@ -148,25 +148,25 @@ L["en"] = {
     "hero_second": "See the projects",
     "hero_area": "Jerusalem, and anywhere in Israel",
     "utility_note": "Quote after the visit, no obligation",
-    "gallery_empty_line": "Ready for a photo of a finished project",
+    "gallery_empty_line": "Placeholder for a project photo",
     "area_label": "Service area",
     "index_label": "The three trades",
     "section_kicker": "Trade",
     "gallery_kicker": "Gallery",
     "photo_pending": "Photo to come",
-    "gallery_note": "Project photos are added as they come. This space is ready to hold them.",
+    "gallery_note": "Photos are added as they come. This placeholder is ready to hold them.",
     "process_kicker": "Step by step",
     "process_h2": "How it works",
-    "process_lead": "Four steps, no surprises.",
+    "process_lead": "Four steps, from message to fitting.",
     "steps": [
-        {"n": "1", "title": "Message on WhatsApp", "text": "A photo of the room, approximate dimensions if you have them, and what you have in mind."},
-        {"n": "2", "title": "Visit and measurements", "text": "We come and see the space, and take everything down properly."},
-        {"n": "3", "title": "Materials and quote", "text": "You choose the fabrics, materials and finishes, with a clear quote."},
-        {"n": "4", "title": "Making and fitting", "text": "We make it, deliver it and fit it."},
+        {"n": "1", "title": "Message on WhatsApp", "text": "A photo of the room, the dimensions if you have them, and what you have in mind. That is enough to start."},
+        {"n": "2", "title": "I come and see", "text": "A visit, measurements taken to the centimetre, fabrics and materials looked at together."},
+        {"n": "3", "title": "A clear quote", "text": "The price, what it covers, the timeline. You decide without pressure."},
+        {"n": "4", "title": "Made and fitted", "text": "Workshop, delivery, installation. We leave when it sits straight."},
     ],
     "contact_kicker": "Contact",
-    "contact_h2": "Let's talk about your project",
-    "contact_lead": "WhatsApp is easiest: send a photo and two lines, and you get an answer.",
+    "contact_h2": "Tell me what you have in mind",
+    "contact_lead": "WhatsApp is easiest: a photo, two lines, and I answer.",
     "contact_name": "Ilan Atlani",
     "contact_phone_label": "Phone and WhatsApp",
     "pending_title": "Still to add",
@@ -181,19 +181,19 @@ L["en"] = {
 
 L["he"] = {
     "code": "he", "dir": "rtl", "file": "he.html", "label": "עב",
-    "title": "JLM Design — וילונות, ריהוט בהתאמה אישית וחיפויי קירות",
-    "desc": "JLM Design: וילונות בהתאמה אישית, ריהוט לפי מידה וחיפויי קיר פנימיים. מבוסס בירושלים, עם נסיעות בכל הארץ. וואטסאפ: 058-678-1896.",
+    "title": "JLM Design — וילונות, ריהוט בהתאמה אישית וריפוד",
+    "desc": "JLM Design: וילונות בהתאמה אישית, ריהוט לפי מידה וריפוד. מבוסס בירושלים, עם נסיעות בכל הארץ. וואטסאפ: 058-678-1896.",
     "brand": "JLM Design",
-    "brand_sub": "וילונות · ריהוט · חיפויי קיר",
+    "brand_sub": "וילונות · ריהוט · ריפוד",
     "nav_aria": "ניווט ראשי",
     "skip": "דלג לתוכן",
-    "nav": [("rideaux", "וילונות"), ("meubles", "ריהוט"), ("murs", "חיפויי קיר"), ("process", "איך זה עובד"), ("contact", "יצירת קשר")],
+    "nav": [("metiers", "תחומים"), ("process", "איך זה עובד"), ("contact", "יצירת קשר")],
     "cta_short": "וואטסאפ",
     "cta": "לכתוב בוואטסאפ",
     "wa_text": "שלום אילן, ראיתי את האתר של JLM Design. אשמח להצעת מחיר עבור: ",
     "hero_eyebrow": "JLM Design · ירושלים",
-    "hero_h1": "וילונות, ריהוט בהתאמה אישית וחיפויי קירות",
-    "hero_lead": "וילונות, ריהוט בהתאמה אישית וחיפויי קיר: שלושה תחומים, בעל מקצוע אחד. מודדים אצלכם בבית, בוחרים יחד את החומרים, ומתקינים.",
+    "hero_h1": "וילונות, ריהוט בהתאמה אישית וריפוד",
+    "hero_lead": "וילונות, ריהוט בהתאמה אישית וריפוד: שלושה תחומים, בעל מקצוע אחד. מודדים אצלכם בבית, בוחרים יחד את החומרים, ומתקינים.",
     "slogan": "כל היופי הזה יכול להיות אצלכם!",
     "reassurance": "רמת גימור מוקפדת · עבודה ישראלית",
     "tagline": "שיחה אחת וזה קורה.",
@@ -238,6 +238,7 @@ L["he"] = {
 ICONS = {
     "curtain": """<svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h24"/><path d="M7 5v22c3.2 0 5.2-2.4 5.2-6.6V5"/><path d="M25 5v22c-3.2 0-5.2-2.4-5.2-6.6V5"/><path d="M7 11.5c2 .6 3.6.6 5.2 0"/><path d="M25 11.5c-2 .6-3.6.6-5.2 0"/></svg>""",
     "furniture": """<svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 6h22v20H5z"/><path d="M5 12.7h22"/><path d="M5 19.3h22"/><path d="M13 6v6.7"/><path d="M21 12.7v6.6"/><path d="M11 19.3v6.7"/></svg>""",
+    "upholstery": """<svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 20v-6.5A3.5 3.5 0 0 1 8.5 10h15A3.5 3.5 0 0 1 27 13.5V20"/><path d="M3 20h26v5H3z"/><path d="M8 25v3"/><path d="M24 25v3"/><path d="M13 6.5l2.5 3.5"/><circle cx="16.6" cy="4.6" r="1.6"/></svg>""",
     "wall": """<svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h9v20H4z"/><path d="M15.5 6h9v20h-9z"/><path d="M27 6h1v20h-1"/><path d="M4 16h9"/><path d="M15.5 11h9"/></svg>""",
     "camera": """<svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10.5h5l2-3h10l2 3h5V25H4z"/><circle cx="16" cy="17.5" r="4.5"/></svg>""",
     "check": """<svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10.5l4 4 8-9"/></svg>""",
@@ -344,17 +345,16 @@ def gallery(key, t):
     return "".join(out), note
 
 
-def trade_section(i, key, t):
+def trade_panel(i, key, t):
     tr = T[key][t["code"]]
     num = "%02d" % (i + 1)
     specs = "".join(
         '<li data-rv style="--d:%dms"><span class="sp-n">%02d</span><span class="sp-t">%s</span></li>'
         % (80 + j * 70, j + 1, html.escape(s)) for j, s in enumerate(tr["items"]))
     gal, note = gallery(key, t)
-    mods = " trade--light trade--flip" if i % 2 == 1 else ""
+    hidden = "" if i == 0 else " hidden"
     return """
-    <section class="trade%(mods)s" id="%(dir)s">
-      <div class="wrap">
+      <div class="panel" id="panel-%(dir)s" role="tabpanel" aria-labelledby="tab-%(dir)s" data-panel="%(dir)s"%(hidden)s>
         <div class="trade-head">
           %(kicker)s
           <h2 class="trade-title" data-rv style="--d:60ms">%(title)s</h2>
@@ -370,12 +370,33 @@ def trade_section(i, key, t):
             %(note)s
           </div>
         </div>
-      </div>
-    </section>""" % {
-        "mods": mods, "dir": T[key]["dir"], "kicker": kicker(num, t["section_kicker"]),
+      </div>""" % {
+        "dir": T[key]["dir"], "hidden": hidden, "kicker": kicker(num, t["section_kicker"]),
         "title": html.escape(tr["title"]), "text": html.escape(tr["text"]), "specs": specs,
         "gal": gal, "note": note, "wa": wa_link(t, tr["wa"]), "cta": html.escape(tr["cta"]), "arw": ARW,
     }
+
+
+def trades_tabs(t):
+    """Les trois métiers en onglets : une barre de boutons, un panneau visible à la fois."""
+    tabs, panels = [], []
+    for i, key in enumerate(TRADE_ORDER):
+        d = T[key]["dir"]
+        tr = T[key][t["code"]]
+        tabs.append(
+            '<button class="tab" type="button" role="tab" id="tab-%s" aria-controls="panel-%s"'
+            ' aria-selected="%s" tabindex="%s" data-tab="%s">'
+            '<span class="tab-n">%02d</span><span class="tab-t">%s</span></button>'
+            % (d, d, "true" if i == 0 else "false", "0" if i == 0 else "-1", d, i + 1,
+               html.escape(tr["title"])))
+        panels.append(trade_panel(i, key, t))
+    return """
+    <section class="trades" id="metiers">
+      <div class="wrap">
+        <div class="tabs" role="tablist" aria-label="%s">%s</div>
+        <div class="panels">%s</div>
+      </div>
+    </section>""" % (html.escape(t["index_label"]), "".join(tabs), "".join(panels))
 
 
 def page(t):
@@ -384,7 +405,7 @@ def page(t):
                   for k, label in t["nav"])
 
     idx = "".join(
-        '<li data-rv style="--d:%dms"><a href="#%s">'
+        '<li data-rv style="--d:%dms"><a href="#metiers" data-goto="%s">'
         '<span class="idx-n">%02d</span>'
         '<span class="idx-t">%s</span>'
         '<span class="idx-d">%s</span>'
@@ -408,7 +429,7 @@ def page(t):
                            % html.escape(T[k][t["code"]]["title"]) for k in TRADE_ORDER)
     ticker = ticker_group * 3
 
-    trades = "".join(trade_section(i, k, t) for i, k in enumerate(TRADE_ORDER))
+    trades = trades_tabs(t)
 
     jsonld = {
         "@context": "https://schema.org",
@@ -608,7 +629,7 @@ def page(t):
         "hero_second": html.escape(t["hero_second"]), "arw": ARW,
         "area_label": html.escape(t["area_label"]), "hero_area": html.escape(t["hero_area"]),
         "utility_note": html.escape(t["utility_note"]), "hero_alt": html.escape(t["hero_alt"]),
-        "first": T[TRADE_ORDER[0]]["dir"], "ticker": ticker,
+        "first": "metiers", "ticker": ticker,
         "intro_kicker": kicker("", t["index_label"]), "idx": idx,
         "trades": trades,
         "reassurance": html.escape(t["reassurance"]), "tagline": html.escape(t["tagline"]),
@@ -621,7 +642,7 @@ def page(t):
         "pending_title": html.escape(t["pending_title"]), "pending_lead": html.escape(t["pending_lead"]),
         "pending": pending,
         "index_label": html.escape(t["index_label"]),
-        "footer_trade_links": "".join('<li><a href="#%s">%s</a></li>' % (T[k]["dir"], html.escape(T[k][t["code"]]["title"]))
+        "footer_trade_links": "".join('<li><a href="#metiers" data-goto="%s">%s</a></li>' % (T[k]["dir"], html.escape(T[k][t["code"]]["title"]))
                                       for k in TRADE_ORDER),
         "signature": html.escape(t["signature"]), "domain": html.escape(t["domain"]),
         "lang_aria": html.escape(t["lang_aria"]), "footer_note": html.escape(t["footer_note"]),

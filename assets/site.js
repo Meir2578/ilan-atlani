@@ -53,6 +53,56 @@
     });
   }
 
+  /* ---- les trois métiers : onglets, comme la bascule de langue ---- */
+  var tablist = document.querySelector(".tabs");
+  if (tablist) {
+    var tabs = [].slice.call(tablist.querySelectorAll('[role="tab"]'));
+    var panels = [].slice.call(document.querySelectorAll("[data-panel]"));
+    var rtl = (root.getAttribute("dir") || "ltr") === "rtl";
+
+    function activate(dir, focus) {
+      for (var a = 0; a < tabs.length; a++) {
+        var on = tabs[a].getAttribute("data-tab") === dir;
+        tabs[a].setAttribute("aria-selected", on ? "true" : "false");
+        tabs[a].setAttribute("tabindex", on ? "0" : "-1");
+        if (on && focus) { tabs[a].focus(); }
+      }
+      for (var b = 0; b < panels.length; b++) {
+        var show = panels[b].getAttribute("data-panel") === dir;
+        panels[b].hidden = !show;
+        if (show) {
+          var rv = panels[b].querySelectorAll("[data-rv]");
+          for (var c = 0; c < rv.length; c++) { rv[c].classList.add("is-in"); }
+        }
+      }
+    }
+
+    for (var d = 0; d < tabs.length; d++) {
+      tabs[d].addEventListener("click", function () { activate(this.getAttribute("data-tab"), false); });
+      tabs[d].addEventListener("keydown", function (e) {
+        var i = tabs.indexOf(this), n = null;
+        var next = rtl ? "ArrowLeft" : "ArrowRight", prev = rtl ? "ArrowRight" : "ArrowLeft";
+        if (e.key === next || e.key === "ArrowDown") { n = tabs[(i + 1) % tabs.length]; }
+        else if (e.key === prev || e.key === "ArrowUp") { n = tabs[(i - 1 + tabs.length) % tabs.length]; }
+        else if (e.key === "Home") { n = tabs[0]; }
+        else if (e.key === "End") { n = tabs[tabs.length - 1]; }
+        if (n) { e.preventDefault(); activate(n.getAttribute("data-tab"), true); }
+      });
+    }
+
+    var gotos = document.querySelectorAll("[data-goto]");
+    for (var g = 0; g < gotos.length; g++) {
+      gotos[g].addEventListener("click", function () { activate(this.getAttribute("data-goto"), false); });
+    }
+
+    var hash = (location.hash || "").replace("#", "");
+    if (hash) {
+      for (var h = 0; h < panels.length; h++) {
+        if (panels[h].getAttribute("data-panel") === hash) { activate(hash, false); }
+      }
+    }
+  }
+
   /* ---- en-tête collant, barre de progression, parallaxe du héros ---- */
   var hdr = document.querySelector("[data-hdr]");
   var prog = document.querySelector(".bar i");
