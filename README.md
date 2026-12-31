@@ -64,9 +64,9 @@ Tant qu'un dossier est vide, la galerie affiche des emplacements « Photo à ven
 
 ## À compléter
 
-1. Horaires d'ouverture — bloc « À compléter » de la section Contact, dans les trois langues.
-2. Adresse exacte, si elle doit figurer sur le site.
-3. Photos de réalisations — les galeries sont en place, elles attendent les fichiers.
+1. Photos de réalisations — les galeries sont en place, elles attendent les fichiers.
+
+Pas de magasin : Ilan se déplace chez le client, prend les mesures sur place et revient poser. Le bloc « En pratique » de la section Contact et le pied de page le disent. Aucun horaire et aucune adresse ne sont affichés.
 
 Aucun avis client, aucune note et aucun chiffre n'est affiché : ils n'ont pas été fournis.
 
