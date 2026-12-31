@@ -591,7 +591,6 @@ def page(t):
         <p class="foot-area">%(hero_area)s</p>
       </div>
       <div class="foot-col">
-        <h4>%(index_label)s</h4>
         <ul>%(footer_trade_links)s</ul>
       </div>
       <div class="foot-col">
