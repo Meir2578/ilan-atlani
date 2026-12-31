@@ -81,7 +81,7 @@ L["fr"] = {
     "wa_text": "Bonjour Ilan, j'ai vu le site JLM Design. J'aimerais un devis pour : ",
     "hero_eyebrow": "JLM Design · Jérusalem",
     "hero_h1": "Rideaux, meubles sur mesure et rembourrage",
-    "hero_lead": "Rideaux, meubles sur mesure, rembourrage : une seule activité, un seul artisan. On vient chez vous, on mesure, on choisit le tissu ensemble, et on pose. Du premier croquis au dernier clou.",
+    "hero_lead": "Rideaux, meubles sur mesure, rembourrage : une seule activité, une seule équipe. On vient chez vous, on mesure, on choisit le tissu ensemble, et on pose. Du premier croquis au dernier clou.",
     "slogan": "Toute cette beauté peut être chez vous.",
     "reassurance": "Finitions à la main · Travail israélien",
     "tagline": "Un seul appel et c'est fait.",
@@ -104,7 +104,7 @@ L["fr"] = {
     "process_lead": "Quatre étapes, du message à la pose.",
     "steps": [
         {"n": "1", "title": "Vous écrivez sur WhatsApp", "text": "Une photo de la pièce, les dimensions si vous les avez, et ce que vous avez en tête. Ça suffit pour commencer."},
-        {"n": "2", "title": "Je viens voir", "text": "Visite chez vous, mesures relevées au centimètre, tissus et matières regardés ensemble."},
+        {"n": "2", "title": "On vient voir", "text": "Visite chez vous, mesures relevées au centimètre, tissus et matières regardés ensemble."},
         {"n": "3", "title": "Un devis clair", "text": "Le prix, ce qu'il comprend, le délai. Vous décidez tranquillement."},
         {"n": "4", "title": "Fabrication et pose", "text": "Atelier, livraison, installation. On repart quand c'est droit."},
     ],
@@ -114,7 +114,7 @@ L["fr"] = {
     "contact_name": "Ilan Atlani",
     "contact_phone_label": "Téléphone et WhatsApp",
     "facts_title": "En pratique",
-    "facts_lead": "Pas de magasin : Ilan vient chez vous, prend les mesures et revient poser.",
+    "facts_lead": "Pas de magasin : une équipe vient chez vous, prend les mesures et revient poser.",
     "facts": ["Déplacement chez le client", "Mesures prises sur place", "Rendez-vous par WhatsApp"],
     "footer_note": "Photos de réalisations à venir.",
     "footer_rights": "Tous droits réservés.",
@@ -136,7 +136,7 @@ L["en"] = {
     "wa_text": "Hello Ilan, I saw the JLM Design website. I'd like a quote for: ",
     "hero_eyebrow": "JLM Design · Jerusalem",
     "hero_h1": "Curtains, custom furniture and upholstery",
-    "hero_lead": "Curtains, custom furniture, upholstery: one line of work, one craftsman. We come to you, measure, choose the fabric together, and fit it. From first sketch to last nail.",
+    "hero_lead": "Curtains, custom furniture, upholstery: one line of work, one team. We come to you, measure, choose the fabric together, and fit it. From first sketch to last nail.",
     "slogan": "All this beauty can be yours.",
     "reassurance": "Hand-finished · Israeli workmanship",
     "tagline": "One call and it's done.",
@@ -159,7 +159,7 @@ L["en"] = {
     "process_lead": "Four steps, from message to fitting.",
     "steps": [
         {"n": "1", "title": "Message on WhatsApp", "text": "A photo of the room, the dimensions if you have them, and what you have in mind. That is enough to start."},
-        {"n": "2", "title": "I come and see", "text": "A visit, measurements taken to the centimetre, fabrics and materials looked at together."},
+        {"n": "2", "title": "We come and see", "text": "A visit, measurements taken to the centimetre, fabrics and materials looked at together."},
         {"n": "3", "title": "A clear quote", "text": "The price, what it covers, the timeline. You decide without pressure."},
         {"n": "4", "title": "Made and fitted", "text": "Workshop, delivery, installation. We leave when it sits straight."},
     ],
@@ -169,8 +169,8 @@ L["en"] = {
     "contact_name": "Ilan Atlani",
     "contact_phone_label": "Phone and WhatsApp",
     "facts_title": "In practice",
-    "facts_lead": "No shop: Ilan comes to you, measures on site and comes back to fit.",
-    "facts": ["Comes to your home", "Measured on site", "Appointments by WhatsApp"],
+    "facts_lead": "No shop: our team comes to you, measures on site and comes back to fit.",
+    "facts": ["We come to your home", "Measured on site", "Appointments by WhatsApp"],
     "footer_note": "Project photos still to come.",
     "footer_rights": "All rights reserved.",
     "lang_aria": "Language",
@@ -191,7 +191,7 @@ L["he"] = {
     "wa_text": "שלום אילן, ראיתי את האתר של JLM Design. אשמח להצעת מחיר עבור: ",
     "hero_eyebrow": "JLM Design · ירושלים",
     "hero_h1": "וילונות, ריהוט בהתאמה אישית וריפוד",
-    "hero_lead": "וילונות, ריהוט בהתאמה אישית וריפוד: תחום אחד, בעל מקצוע אחד. מגיעים אליכם הביתה, מודדים, בוחרים יחד את הבד ומתקינים.",
+    "hero_lead": "וילונות, ריהוט בהתאמה אישית וריפוד: תחום אחד, צוות אחד. מגיעים אליכם הביתה, מודדים, בוחרים יחד את הבד ומתקינים.",
     "slogan": "כל היופי הזה יכול להיות אצלכם!",
     "reassurance": "רמת גימור מוקפדת · עבודה ישראלית",
     "tagline": "שיחה אחת וזה קורה.",
@@ -224,7 +224,7 @@ L["he"] = {
     "contact_name": "אילן אטלני",
     "contact_phone_label": "טלפון ווואטסאפ",
     "facts_title": "בפועל",
-    "facts_lead": "אין חנות: אילן מגיע אליכם הביתה, מודד במקום וחוזר להתקין.",
+    "facts_lead": "אין חנות: הצוות מגיע אליכם הביתה, מודד במקום וחוזר להתקין.",
     "facts": ["הגעה עד הבית", "מדידה במקום", "תיאום פגישה בוואטסאפ"],
     "footer_note": "תמונות עבודות יתווספו בהמשך.",
     "footer_rights": "כל הזכויות שמורות.",
@@ -410,12 +410,11 @@ def trades_tabs(t):
     <section class="trades" id="metiers">
       <div class="trades-top">
         <div class="wrap">
-          %s
           <div class="tabs" role="tablist" aria-label="%s">%s</div>
         </div>
       </div>
       <div class="panels">%s</div>
-    </section>""" % (kicker("", t["index_label"]), html.escape(t["index_label"]), "".join(tabs), "".join(panels))
+    </section>""" % (html.escape(t["index_label"]), "".join(tabs), "".join(panels))
 
 
 def page(t):
