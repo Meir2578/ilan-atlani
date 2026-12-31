@@ -75,13 +75,13 @@ L["fr"] = {
     "brand_sub": "Rideaux · Meubles · Rembourrage",
     "nav_aria": "Navigation principale",
     "skip": "Aller au contenu",
-    "nav": [("metiers", "Ce qu'il fait"), ("process", "Déroulé"), ("contact", "Contact")],
+    "nav": [("metiers", "Métiers"), ("process", "Déroulé"), ("contact", "Contact")],
     "cta_short": "WhatsApp",
     "cta": "Écrire sur WhatsApp",
     "wa_text": "Bonjour Ilan, j'ai vu le site JLM Design. J'aimerais un devis pour : ",
     "hero_eyebrow": "JLM Design · Jérusalem",
     "hero_h1": "Rideaux, meubles sur mesure et rembourrage",
-    "hero_lead": "Rideaux, meubles sur mesure, rembourrage : une seule activité, un seul artisan. On vient chez vous, on mesure, on choisit le tissu ensemble, et on pose. Du premier croquis au dernier clou.",
+    "hero_lead": "Rideaux, meubles sur mesure, rembourrage : trois métiers, un seul artisan. On vient chez vous, on mesure, on choisit le tissu ensemble, et on pose. Du premier croquis au dernier clou.",
     "slogan": "Toute cette beauté peut être chez vous.",
     "reassurance": "Finitions à la main · Travail israélien",
     "tagline": "Un seul appel et c'est fait.",
@@ -94,8 +94,8 @@ L["fr"] = {
     "utility_note": "Devis après visite, sans engagement",
     "gallery_empty_line": "Emplacement provisoire pour une photo de réalisation",
     "area_label": "Zone d'intervention",
-    "index_label": "Ce qu'il fait",
-    "section_kicker": "Prestation",
+    "index_label": "Les trois métiers",
+    "section_kicker": "Métier",
     "gallery_kicker": "Galerie",
     "photo_pending": "Photo à venir",
     "gallery_note": "Les photos arrivent au fur et à mesure. Cet emplacement provisoire est prêt à les recevoir.",
@@ -113,10 +113,11 @@ L["fr"] = {
     "contact_lead": "Le plus simple, c'est WhatsApp : une photo, deux lignes, et je réponds.",
     "contact_name": "Ilan Atlani",
     "contact_phone_label": "Téléphone et WhatsApp",
-    "facts_title": "En pratique",
-    "facts_lead": "Pas de magasin : Ilan vient chez vous, prend les mesures et revient poser.",
-    "facts": ["Déplacement chez le client", "Mesures prises sur place", "Rendez-vous par WhatsApp"],
-    "footer_note": "Photos de réalisations à venir.",
+    "pending_title": "À compléter",
+    "pending_lead": "Ces informations ne sont pas encore sur le site. Elles s'ajoutent en une ligne dès qu'elles sont confirmées.",
+    "pending": ["Horaires d'ouverture", "Adresse exacte, si elle doit figurer"],
+    "pending_tag": "à confirmer",
+    "footer_note": "Site en cours de finition : horaires, adresse exacte et photos de réalisations à venir.",
     "footer_rights": "Tous droits réservés.",
     "lang_aria": "Langue",
     "call": "Appeler",
@@ -130,13 +131,13 @@ L["en"] = {
     "brand_sub": "Curtains · Furniture · Upholstery",
     "nav_aria": "Main navigation",
     "skip": "Skip to content",
-    "nav": [("metiers", "What he does"), ("process", "Process"), ("contact", "Contact")],
+    "nav": [("metiers", "Trades"), ("process", "Process"), ("contact", "Contact")],
     "cta_short": "WhatsApp",
     "cta": "Message on WhatsApp",
     "wa_text": "Hello Ilan, I saw the JLM Design website. I'd like a quote for: ",
     "hero_eyebrow": "JLM Design · Jerusalem",
     "hero_h1": "Curtains, custom furniture and upholstery",
-    "hero_lead": "Curtains, custom furniture, upholstery: one line of work, one craftsman. We come to you, measure, choose the fabric together, and fit it. From first sketch to last nail.",
+    "hero_lead": "Curtains, custom furniture, upholstery: three trades, one craftsman. We come to you, measure, choose the fabric together, and fit it. From first sketch to last nail.",
     "slogan": "All this beauty can be yours.",
     "reassurance": "Hand-finished · Israeli workmanship",
     "tagline": "One call and it's done.",
@@ -149,8 +150,8 @@ L["en"] = {
     "utility_note": "Quote after the visit, no obligation",
     "gallery_empty_line": "Placeholder for a project photo",
     "area_label": "Service area",
-    "index_label": "What he does",
-    "section_kicker": "Service",
+    "index_label": "The three trades",
+    "section_kicker": "Trade",
     "gallery_kicker": "Gallery",
     "photo_pending": "Photo to come",
     "gallery_note": "Photos are added as they come. This placeholder is ready to hold them.",
@@ -168,10 +169,11 @@ L["en"] = {
     "contact_lead": "WhatsApp is easiest: a photo, two lines, and I answer.",
     "contact_name": "Ilan Atlani",
     "contact_phone_label": "Phone and WhatsApp",
-    "facts_title": "In practice",
-    "facts_lead": "No shop: Ilan comes to you, measures on site and comes back to fit.",
-    "facts": ["Comes to your home", "Measured on site", "Appointments by WhatsApp"],
-    "footer_note": "Project photos still to come.",
+    "pending_title": "Still to add",
+    "pending_lead": "These details are not on the site yet. Each one takes a single line once it is confirmed.",
+    "pending": ["Opening hours", "Exact address, if it should appear"],
+    "pending_tag": "to confirm",
+    "footer_note": "Site being finished: opening hours, exact address and project photos still to come.",
     "footer_rights": "All rights reserved.",
     "lang_aria": "Language",
     "call": "Call",
@@ -185,13 +187,13 @@ L["he"] = {
     "brand_sub": "וילונות · ריהוט · ריפוד",
     "nav_aria": "ניווט ראשי",
     "skip": "דלג לתוכן",
-    "nav": [("metiers", "מה הוא עושה"), ("process", "איך זה עובד"), ("contact", "יצירת קשר")],
+    "nav": [("metiers", "תחומים"), ("process", "איך זה עובד"), ("contact", "יצירת קשר")],
     "cta_short": "וואטסאפ",
     "cta": "לכתוב בוואטסאפ",
     "wa_text": "שלום אילן, ראיתי את האתר של JLM Design. אשמח להצעת מחיר עבור: ",
     "hero_eyebrow": "JLM Design · ירושלים",
     "hero_h1": "וילונות, ריהוט בהתאמה אישית וריפוד",
-    "hero_lead": "וילונות, ריהוט בהתאמה אישית וריפוד: תחום אחד, בעל מקצוע אחד. מגיעים אליכם הביתה, מודדים, בוחרים יחד את הבד ומתקינים.",
+    "hero_lead": "וילונות, ריהוט בהתאמה אישית וריפוד: שלושה תחומים, בעל מקצוע אחד. מודדים אצלכם בבית, בוחרים יחד את החומרים, ומתקינים.",
     "slogan": "כל היופי הזה יכול להיות אצלכם!",
     "reassurance": "רמת גימור מוקפדת · עבודה ישראלית",
     "tagline": "שיחה אחת וזה קורה.",
@@ -204,8 +206,8 @@ L["he"] = {
     "utility_note": "הצעת מחיר אחרי ביקור, בלי התחייבות",
     "gallery_empty_line": "מקום פנוי לתמונת עבודה",
     "area_label": "אזור פעילות",
-    "index_label": "מה הוא עושה",
-    "section_kicker": "שירות",
+    "index_label": "שלושת התחומים",
+    "section_kicker": "תחום",
     "gallery_kicker": "גלריה",
     "photo_pending": "תמונה בקרוב",
     "gallery_note": "תמונות העבודות יתווספו בהדרגה. המקום הזה מוכן לקלוט אותן.",
@@ -223,10 +225,11 @@ L["he"] = {
     "contact_lead": "הכי פשוט בוואטסאפ: שולחים תמונה ושתי שורות, ומקבלים תשובה.",
     "contact_name": "אילן אטלני",
     "contact_phone_label": "טלפון ווואטסאפ",
-    "facts_title": "בפועל",
-    "facts_lead": "אין חנות: אילן מגיע אליכם הביתה, מודד במקום וחוזר להתקין.",
-    "facts": ["הגעה עד הבית", "מדידה במקום", "תיאום פגישה בוואטסאפ"],
-    "footer_note": "תמונות עבודות יתווספו בהמשך.",
+    "pending_title": "להשלמה",
+    "pending_lead": "הפרטים האלה עוד לא באתר. כל אחד מהם מתווסף בשורה אחת ברגע שהוא מאושר.",
+    "pending": ["שעות פעילות", "כתובת מדויקת, אם צריך להציג"],
+    "pending_tag": "להשלמה",
+    "footer_note": "האתר בהשלמה: שעות פעילות, כתובת מדויקת ותמונות עבודות יתווספו בהמשך.",
     "footer_rights": "כל הזכויות שמורות.",
     "lang_aria": "שפה",
     "call": "להתקשר",
@@ -343,7 +346,7 @@ def gallery(key, t):
 
 
 def trade_panel(i, key, t):
-    """Un ecran par prestation : fond plein, mot geant derriere, cartes qui defilent devant."""
+    """Un ecran par metier : fond plein, mot geant derriere, cartes qui defilent devant."""
     tr = T[key][t["code"]]
     d = T[key]["dir"]
     num = "%02d" % (i + 1)
@@ -394,7 +397,7 @@ def trade_panel(i, key, t):
 
 
 def trades_tabs(t):
-    """Les prestations en onglets : une barre de boutons, un panneau visible à la fois."""
+    """Les trois métiers en onglets : une barre de boutons, un panneau visible à la fois."""
     tabs, panels = [], []
     for i, key in enumerate(TRADE_ORDER):
         d = T[key]["dir"]
@@ -432,8 +435,8 @@ def page(t):
            html.escape(s_["title"]), html.escape(s_["text"]))
         for i, s_ in enumerate(t["steps"]))
 
-    facts = "".join('<li>%s<span>%s</span></li>' % (ICONS["check"], html.escape(p))
-                    for p in t["facts"])
+    pending = "".join('<li><span>%s</span><em>%s</em></li>' % (html.escape(p), html.escape(t["pending_tag"]))
+                      for p in t["pending"])
 
     ticker_group = "".join('<span>%s</span><i class="sep" aria-hidden="true"></i>'
                            % html.escape(T[k][t["code"]]["title"]) for k in TRADE_ORDER)
@@ -571,10 +574,10 @@ def page(t):
           <p class="contact-name"><b>%(contact_name)s</b><span>%(contact_phone_label)s <a href="tel:+972586781896"><bdi>%(phone)s</bdi></a></span></p>
           <p class="contact-area">%(pin)s<span><b>%(area_label)s</b> %(hero_area)s</span></p>
         </div>
-        <aside class="practice" data-rv style="--d:120ms">
-          <h3>%(facts_title)s</h3>
-          <p>%(facts_lead)s</p>
-          <ul>%(facts)s</ul>
+        <aside class="pending" data-rv style="--d:120ms">
+          <h3>%(pending_title)s</h3>
+          <p>%(pending_lead)s</p>
+          <ul>%(pending)s</ul>
         </aside>
       </div>
     </section>
@@ -640,8 +643,8 @@ def page(t):
         "contact_lead": html.escape(t["contact_lead"]), "call": html.escape(t["call"]),
         "contact_name": html.escape(t["contact_name"]), "contact_phone_label": html.escape(t["contact_phone_label"]),
         "phone": PHONE_DISPLAY, "pin": ICONS["pin"],
-        "facts_title": html.escape(t["facts_title"]), "facts_lead": html.escape(t["facts_lead"]),
-        "facts": facts,
+        "pending_title": html.escape(t["pending_title"]), "pending_lead": html.escape(t["pending_lead"]),
+        "pending": pending,
         "index_label": html.escape(t["index_label"]),
         "footer_trade_links": "".join('<li><a href="#metiers" data-goto="%s">%s</a></li>' % (T[k]["dir"], html.escape(T[k][t["code"]]["title"]))
                                       for k in TRADE_ORDER),
